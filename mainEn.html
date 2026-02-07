@@ -1,0 +1,2373 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Tajawal:wght@200;300;400;500;700;800;900&display=swap"
+      rel="stylesheet"
+    />
+    <!-- Link Swiper's CSS -->
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css"
+    />
+
+    <script
+      src="https://kit.fontawesome.com/e21b92430b.js"
+      crossorigin="anonymous"
+    ></script>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <title>lezaroma</title>
+  </head>
+  <body class="relative">
+    <button class="fixed right-3 bottom-3 z-[100]">
+      <img
+        id="fixedsearch"
+        class="w-20 md:w-28"
+        src="./assets/logos/about-us-search.svg"
+        alt=""
+      />
+    </button>
+    <header>
+      <nav
+        class="flex justify-between items-center gap-3 bg-black bg-opacity-5 backdrop-blur-md absolute z-[9999] w-full"
+      >
+        <div
+          class="w-[46.6%] md:w-[29.22%] md:h-[120px] h-[88px] bg-[#2B2B2B] [clip-path:polygon(0%_0%,80%_0%,100%_100%,0%_100%)] flex justify-start md:justify-center items-center pl-2"
+        >
+          <img
+            id="menu-toggle"
+            class="md:hidden cursor-pointer"
+            src="./assets/logos/burgermenu.svg"
+            alt=""
+          />
+
+          <img
+            class="w-32 lg:w-auto pr-7"
+            src="./assets/logos/lazeroma.svg"
+            alt=""
+          />
+        </div>
+        <div
+          class="hidden md:flex gap-2 lg:gap-6 sm:text-sm md:text-l lg:text-xl font-medium"
+        >
+          <a
+            class="hover:text-[#F26B21] text-[#F26B21] flex flex-col items-center group"
+            href="mainEn.html"
+          >
+            <p>الرئيسية</p>
+            <img src="./assets/logos/line.svg" class="mt-1 block" />
+          </a>
+          <div
+            onclick="document.getElementById('linkDropdown').classList.toggle('hidden')"
+            class="relative flex gap-1 items-center pb-[17px] cursor-pointer group"
+          >
+            <p class="group-hover:text-[#F26B21]">من نحن</p>
+            <i
+              class="fa-solid fa-chevron-down text-sm group-hover:text-[#F26B21]"
+            ></i>
+            <div
+              id="linkDropdown"
+              class="absolute hidden md:top-8 md:p-1 bg-[#000000CC] w-22 h-24 rounded-md"
+            >
+              <a class="hover:text-[#F26B21]" href="aboutusEn.html"> من نحن </a>
+              <a class="hover:text-[#F26B21]" href="ourclientsEn.html">
+                عملاؤنا</a
+              >
+              <a class="hover:text-[#F26B21]" href="eventsEn.html">
+                فعالياتنا</a
+              >
+            </div>
+          </div>
+          <a
+            class="hover:text-[#F26B21] focus:text-[#F26B21] flex flex-col items-center group"
+            href="flavorcategoriesEn.html"
+          >
+            <p>أصناف النكهات</p>
+
+            <img
+              src="./assets/logos/line.svg"
+              class="mt-1 hidden group-focus-within:block"
+            />
+          </a>
+          <a
+            class="hover:text-[#F26B21] focus:text-[#F26B21] flex flex-col items-center group"
+            href="flavorsEn.html"
+            ><p>النكهات</p>
+            <img
+              src="./assets/logos/line.svg"
+              class="mt-1 hidden group-focus-within:block"
+          /></a>
+          <a
+            class="hover:text-[#F26B21] focus:text-[#F26B21] flex flex-col items-center group"
+            href="blogEn.html"
+          >
+            <p>المدونة</p>
+            <img
+              src="./assets/logos/line.svg"
+              class="mt-1 hidden group-focus-within:block"
+          /></a>
+        </div>
+        <div class="flex gap-1 lg:gap-3 pr-2 md:pr-6">
+          <button class="bg-[#F26B21] rounded-lg font-medium hidden md:flex">
+            <a href="contactusEn.html">
+              <div class="flex p-2 gap-2">
+                <p class="sm:text-sm md:text-l lg:text-xl">تواصل معنا</p>
+                <img class="sm:w-6" src="./assets/logos/phone.svg" alt="" />
+              </div>
+            </a>
+          </button>
+          <div
+            onclick="document.getElementById('langDropdown').classList.toggle('hidden')"
+            class="relative cursor-pointer group"
+          >
+            <button class="bg-[#2B2B2B] rounded-lg font-medium">
+              <div class="flex p-1 lg:p-2 gap-2 items-center">
+                <img
+                  class="w-7 h-5 rounded-[3px]"
+                  src="./assets/img/english.jpg"
+                  alt=""
+                />
+                <p>EN</p>
+              </div>
+            </button>
+            <div
+              id="langDropdown"
+              class="absolute hidden bg-[#2B2B2B] rounded-lg font-medium"
+            >
+              <a href="main.html">
+                <div class="flex p-1 lg:p-2 gap-2">
+                  <img src="./assets/logos/saudi.svg" alt="" />
+                  <p>AR</p>
+                </div>
+              </a>
+              <a href="mainTr.html">
+                <div class="flex p-1 lg:p-2 gap-2 items-center">
+                  <img
+                    class="w-7 h-5 rounded-[3px]"
+                    src="./assets/img/turkey.jpg"
+                    alt=""
+                  />
+                  <p>TR</p>
+                </div>
+              </a>
+            </div>
+          </div>
+        </div>
+      </nav>
+    </header>
+    <main>
+      <!-- HERO SECTION -->
+      <section class="bg-cover bg-center h-screen">
+        <div
+          class="grid sm:grid-cols-12 gap-4 relative h-screen w-full overflow-hidden"
+        >
+          <video
+            class="absolute top-0 left-0 w-full h-full object-cover z-[-1]"
+            autoplay
+            muted
+            loop
+            playsinline
+          >
+            <source src="/assets/video/hero video.mp4" type="video/mp4" />
+            Your browser does not support the video tag.
+          </video>
+          <div class="flex flex-col-reverse sm:col-span-8 md:col-span-7">
+            <div
+              class="overflow-hidden flex flex-col pb-14 sm:pb-[70px] lg:pb-[175px] px-2 sm:pl-16 gap-4"
+            >
+              <div class="bg-[#F26B21] w-40 flex flex-col p-2 gap-2 rounded-lg">
+                <a href="eventsEn.html">
+                  <div class="flex flex-col gap-2">
+                    <p>الافتتاح</p>
+                    <div class="flex">
+                      <p>25 مايو 2025</p>
+                      <img
+                        src="./assets/logos/calendar-svgrepo-com (2) 1.svg"
+                        alt=""
+                      />
+                    </div>
+                  </div>
+                </a>
+              </div>
+              <div class="flex gap-4 max-w-96 h-auto">
+                <div class="relative">
+                  <!-- Circle Background -->
+                  <svg class="w-full h-full rotate-[-90deg]">
+                    <circle
+                      id="progressCircle4"
+                      cx="50%"
+                      cy="50%"
+                      r="40"
+                      fill="rgba(255, 255, 255, 0.2)"
+                      stroke="#fff"
+                      stroke-width="4"
+                      stroke-dasharray="440"
+                      stroke-dashoffset="440"
+                      stroke-linecap="round"
+                    />
+                  </svg>
+
+                  <!-- Optional content inside the circle -->
+                  <div
+                    class="absolute inset-0 flex flex-col items-center justify-center"
+                  >
+                    <p id="timerText4"></p>
+                    <p>ثواني</p>
+                  </div>
+                </div>
+
+                <div class="relative">
+                  <!-- Circle Background -->
+                  <svg class="w-full h-full rotate-[-90deg]">
+                    <circle
+                      id="progressCircle3"
+                      cx="50%"
+                      cy="50%"
+                      r="40"
+                      fill="rgba(255, 255, 255, 0.2)"
+                      stroke="#fff"
+                      stroke-width="4"
+                      stroke-dasharray="440"
+                      stroke-dashoffset="440"
+                      stroke-linecap="round"
+                    />
+                  </svg>
+
+                  <!-- Optional content inside the circle -->
+                  <div
+                    class="absolute inset-0 flex flex-col items-center justify-center"
+                  >
+                    <span id="timerText3"></span>
+                    <p>دقائق</p>
+                  </div>
+                </div>
+
+                <div class="relative">
+                  <!-- Circle Background -->
+                  <svg class="w-full h-full rotate-[-90deg]">
+                    <circle
+                      id="progressCircle2"
+                      cx="50%"
+                      cy="50%"
+                      r="40"
+                      fill="rgba(255, 255, 255, 0.2)"
+                      stroke="#fff"
+                      stroke-width="4"
+                      stroke-dasharray="440"
+                      stroke-dashoffset="440"
+                      stroke-linecap="round"
+                    />
+                  </svg>
+
+                  <div
+                    class="absolute inset-0 flex flex-col items-center justify-center"
+                  >
+                    <span id="timerText2"></span>
+                    <p>ساعات</p>
+                  </div>
+                </div>
+
+                <div class="relative">
+                  <!-- Circle Background -->
+                  <svg class="w-full h-full rotate-[-90deg]">
+                    <circle
+                      id="progressCircle1"
+                      cx="50%"
+                      cy="50%"
+                      r="40"
+                      fill="rgba(255, 255, 255, 0.2)"
+                      stroke="#fff"
+                      stroke-width="4"
+                      stroke-dasharray="440"
+                      stroke-dashoffset="440"
+                      stroke-linecap="round"
+                    />
+                  </svg>
+                  <!-- Optional content inside the circle -->
+                  <div
+                    class="absolute inset-0 flex flex-col items-center justify-center"
+                  >
+                    <span id="timerText1"></span>
+                    <p>أيام</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="hidden sm:col-span-2 md:col-span-2"></div>
+          <div class="hidden md:col-span-3"></div>
+        </div>
+      </section>
+      <!-- About us -->
+      <section class="relative">
+        <div
+          class="absolute news-slider py-3 bg-black bg-opacity-65 backdrop-blur-sm z-10 w-full overflow-hidden whitespace-nowrap"
+        >
+          <div class="animate-news flex gap-14 px-4">
+            <div class="flex items-center">
+              <img class="w-14" src="./assets/logos/orange.svg" alt="" />
+              <p class="font-medium text-sm md:text-2xl">
+                هذا النص هو مثال لنص يمكن أن يستبدل في نفس المساحة،
+              </p>
+            </div>
+            <div class="flex items-center">
+              <img class="w-14" src="./assets/logos/orange.svg" alt="" />
+              <p class="font-medium text-sm md:text-2xl">kjhsadsadsadsad</p>
+            </div>
+          </div>
+        </div>
+        <div class="bg-[#1C1C1C] pt-20 pb-11">
+          <img
+            class="h-[150px] lg:h-[217px] absolute top-0 left-1/4 lg:left-0 lg:block"
+            src="./assets/logos/لاتىنةو 1.svg"
+            alt=""
+          />
+          <img
+            class="absolute top-0 right-0 hidden lg:h-[217px] lg:block"
+            src="./assets/logos/لاتىنةو 1.svg"
+            alt=""
+          />
+
+          <img
+            class="w-full mt-[-5px] md:mt-0 lg:-mt-3"
+            src="./assets/logos/aboutus lines.svg"
+            alt=""
+          />
+          <div class="flex flex-col items-center">
+            <p class="text-[24px] md:text-[40px] font-bold">من نحن</p>
+            <img
+              class="mt-[-10px] md:mt-[-20px] w-16 md:w-auto"
+              src="./assets/logos/sectionsline.svg"
+              alt=""
+            />
+          </div>
+          <div class="grid grid-cols-12 pt-6 md:p-6">
+            <div
+              class="flex flex-col gap-4 col-span-7 md:col-span-6 lg:col-span-3 p-4 md:p-12 lg:pt-36"
+            >
+              <p class="text-lg md:text-4xl font-bold">
+                نكهات تُوقظ <span class="text-[#F26B21]">الحواس </span>وتبقى في
+                <span class="text-[#F26B21]">الذاكرة.</span>
+              </p>
+              <p class="text-sm md:text-[16px] md:font-medium">
+                ✨ من نحن – Lezaroma® "أربعة عقود من التميّز في صناعة النكهات...
+                والرحلة مستمرة منذ عام 1982 💪🏻 Lezaroma هي شركة متخصصة في إنتاج
+                النكهات، تأسّست في عمّان – الأردن عام 1982، وانطلقت إلى السوق
+                التركي والعالمي من إسطنبول في عام 2018، حاملة معها إرثً...
+              </p>
+              <a href="aboutusEn.html">
+                <button
+                  class="md:mt-3 p-1 text-[#F26B21] w-[118px] md:lg:w-[242px] bg-[#F26B210A] border border-[#F26B21] rounded-lg"
+                >
+                  عرض المزيد
+                </button>
+              </a>
+            </div>
+
+            <div class="col-span-5 md:col-span-6 relative">
+              <img
+                class="absolute top-[42%] md:top-[36%] left-[34%] w-[35%]"
+                src="./assets/img/botato.png"
+                alt=""
+              />
+              <img
+                class="h-full"
+                src="./assets/logos/aboutusmainlogo.svg"
+                alt=""
+              />
+            </div>
+            <div
+              class="hidden lg:flex lg:col-span-3 px-6 flex-col gap-4 lg:pt-36"
+            >
+              <div
+                class="bg-[#EFEFEF1A] border border-[#fff] rounded-2xl flex flex-col p-4 gap-1"
+              >
+                <div class="flex gap-2">
+                  <img src="./assets/logos/medal.svg" alt="" />
+                  <p class="text-lg font-bold text-[#F26B21]">جودة لا تُضاهى</p>
+                </div>
+                <p class="text-[16px] font-normal">
+                  نلتزم باستخدام أجود المكوّنات الطبيعية، مع الحرص على أعلى
+                  معايير التصنيع.
+                </p>
+              </div>
+              <div
+                class="bg-[#EFEFEF1A] border border-[#fff] rounded-2xl flex flex-col p-4 gap-1"
+              >
+                <div class="flex gap-2">
+                  <img src="./assets/logos/plant.svg" alt="" />
+                  <p class="text-lg font-bold text-[#F26B21]">
+                    تنوع يُلهم الذوّاقة
+                  </p>
+                </div>
+                <p class="text-[16px] font-normal">
+                  نوفّر باقة واسعة من النكهات التي تُلائم جميع الأذواق، من
+                  الكلاسيكي إلى الجريء والمبتكر.
+                </p>
+              </div>
+              <div
+                class="bg-[#EFEFEF1A] border border-[#fff] rounded-2xl flex flex-col p-4 gap-1"
+              >
+                <div class="flex gap-2">
+                  <img src="./assets/logos/lemon.svg" alt="" />
+                  <p class="text-lg font-bold text-[#F26B21]">
+                    تفاصيل تُحدث الفرق
+                  </p>
+                </div>
+                <p class="text-[16px] font-normal">
+                  ننهتم بكل تفصيلة، من المكوّن إلى التغليف، لنُقدّم لكم منتجاً
+                  متكاملاً يعكس شغفنا.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- flavor section -->
+      <section class="flavor relative">
+        <img
+          class="absolute w-[10%] left-[10%] md:top-8"
+          src="./assets/logos/cheese (1) 1.svg "
+          alt=""
+        />
+        <img
+          class="absolute w-[14%] h-[233px] right-0 top-[-91px] md:top-0"
+          src="./assets/logos/lemon 1.svg"
+          alt=""
+        />
+
+        <div class="flex flex-col items-center bg-[#1C1C1C] pb-8 md:pb-28">
+          <p class="text-[24px] md:text-[40px] font-bold">أصناف النكهات</p>
+          <img
+            class="mt-[-10px] md:mt-[-20px] w-16 md:w-auto"
+            src="./assets/logos/sectionsline.svg"
+            alt=""
+          />
+          <p class="text-[10px] md:text-2xl font-medium pt-2 md:pt-3">
+            نبحث دائماً عن المذاق الفريد، ونختار مكوناتنا بعناية لنمنحكم لحظات
+            لا تُنسى.
+          </p>
+        </div>
+        <div
+          class="swiper-section1 bg-[url('./assets/img/swiperbackground.png')] bg-cover bg-center"
+        >
+          <div class="w-full h-full">
+            <!-- swiper  -->
+            <div class="containe w-full h-full">
+              <div class="swiper mySwiper w-full lg:h-full">
+                <div class="swiper-wrapper">
+                  <div
+                    id="flavor-slide"
+                    class="swiper-slide flex items-center justify-center relative"
+                  >
+                    <div id="active-img" class="absolute top-0 z-10">
+                      <div
+                        class="bg-[#292929] p-4 rounded-full text-center h-[90px] sm:h-[130px] md:h-[165px] lg:h-[220px] aspect-square flex flex-col justify-center items-center"
+                      >
+                        <img
+                          class="w-[60px] md:w-[151px]"
+                          src="./assets/logos/cheese-wedge-svgrepo-com.svg"
+                          alt=""
+                        />
+                      </div>
+                    </div>
+                    <div
+                      id="not-active-img"
+                      class="bg-[#292929] p-4 rounded-full text-center h-[60px] sm:h-[70px] md:h-[130px] lg:h-[150px] aspect-square flex flex-col justify-center items-center"
+                    >
+                      <img
+                        class="w-[50px] md:w-[75px]"
+                        src="./assets/logos/cheese-wedge-svgrepo-com.svg"
+                        alt=""
+                      />
+                      <p
+                        class="font-medium text-[#7F7F7F] text-[8px] md:text-lg"
+                      >
+                        الفلفل
+                      </p>
+                    </div>
+                    <div
+                      id="swiper-item-description"
+                      class="p-4 md:p-6 lg:p-5 flex flex-col justify-center items-center mt-12 sm:mt-20 md:mt-24 lg:mt-32"
+                    >
+                      <div
+                        class="flex flex-col justify-center items-center text-center gap-3 pt-8 sm:pt-12 lg:pt-20 lg:pb-8"
+                      >
+                        <p
+                          class="text-[10px] font-bold md:text-[24px] text-[#F26B21]"
+                        >
+                          الجبن
+                        </p>
+                        <p class="text-[7px] md:text-[16px]">
+                          هذا النص هو مثال لنص يمكن أن يستبدل في نفس المساحة،
+                          لقد تم
+                        </p>
+                        <a href="flavorcategoriesEn.html">
+                          <button
+                            class="bg-[#FFFFFF0D] rounded-sm md:rounded-lg py-1 px-[10px] border border-[#FFFFFF52] text-[7px] md:text-xl"
+                          >
+                            عرض النكهات
+                          </button>
+                        </a>
+                      </div>
+                    </div>
+                  </div>
+                  <div
+                    id="flavor-slide"
+                    class="swiper-slide flex items-center justify-center relative"
+                  >
+                    <div id="active-img" class="absolute top-0 z-10">
+                      <div
+                        class="bg-[#292929] p-4 rounded-full text-center h-[90px] sm:h-[130px] md:h-[165px] lg:h-[220px] aspect-square flex flex-col justify-center items-center"
+                      >
+                        <img
+                          class="w-[60px] md:w-[151px]"
+                          src="./assets/logos/cheese-wedge-svgrepo-com.svg"
+                          alt=""
+                        />
+                      </div>
+                    </div>
+                    <div
+                      id="not-active-img"
+                      class="bg-[#292929] p-4 rounded-full text-center h-[60px] sm:h-[70px] md:h-[130px] lg:h-[150px] aspect-square flex flex-col justify-center items-center"
+                    >
+                      <img
+                        class="w-[50px] md:w-[75px]"
+                        src="./assets/logos/cheese-wedge-svgrepo-com.svg"
+                        alt=""
+                      />
+                      <p
+                        class="font-medium text-[#7F7F7F] text-[8px] md:text-lg"
+                      >
+                        الفلفل
+                      </p>
+                    </div>
+                    <div
+                      id="swiper-item-description"
+                      class="p-4 md:p-6 lg:p-5 flex flex-col justify-center items-center mt-12 sm:mt-20 md:mt-24 lg:mt-32"
+                    >
+                      <div
+                        class="flex flex-col justify-center items-center text-center gap-3 pt-8 sm:pt-12 lg:pt-20 lg:pb-8"
+                      >
+                        <p
+                          class="text-[10px] font-bold md:text-[24px] text-[#F26B21]"
+                        >
+                          الجبن
+                        </p>
+                        <p class="text-[7px] md:text-[16px]">
+                          هذا النص هو مثال لنص يمكن أن يستبدل في نفس المساحة،
+                          لقد تم
+                        </p>
+                        <a href="flavorcategoriesEn.html">
+                          <button
+                            class="bg-[#FFFFFF0D] rounded-sm md:rounded-lg py-1 px-[10px] border border-[#FFFFFF52] text-[7px] md:text-xl"
+                          >
+                            عرض النكهات
+                          </button>
+                        </a>
+                      </div>
+                    </div>
+                  </div>
+                  <div
+                    id="flavor-slide"
+                    class="swiper-slide flex items-center justify-center relative"
+                  >
+                    <div id="active-img" class="absolute top-0 z-10">
+                      <div
+                        class="bg-[#292929] p-4 rounded-full text-center h-[90px] sm:h-[130px] md:h-[165px] lg:h-[220px] aspect-square flex flex-col justify-center items-center"
+                      >
+                        <img
+                          class="w-[60px] md:w-[151px]"
+                          src="./assets/logos/cheese-wedge-svgrepo-com.svg"
+                          alt=""
+                        />
+                      </div>
+                    </div>
+                    <div
+                      id="not-active-img"
+                      class="bg-[#292929] p-4 rounded-full text-center h-[60px] sm:h-[70px] md:h-[130px] lg:h-[150px] aspect-square flex flex-col justify-center items-center"
+                    >
+                      <img
+                        class="w-[50px] md:w-[75px]"
+                        src="./assets/logos/cheese-wedge-svgrepo-com.svg"
+                        alt=""
+                      />
+                      <p
+                        class="font-medium text-[#7F7F7F] text-[8px] md:text-lg"
+                      >
+                        الفلفل
+                      </p>
+                    </div>
+                    <div
+                      id="swiper-item-description"
+                      class="p-4 md:p-6 lg:p-5 flex flex-col justify-center items-center mt-12 sm:mt-20 md:mt-24 lg:mt-32"
+                    >
+                      <div
+                        class="flex flex-col justify-center items-center text-center gap-3 pt-8 sm:pt-12 lg:pt-20 lg:pb-8"
+                      >
+                        <p
+                          class="text-[10px] font-bold md:text-[24px] text-[#F26B21]"
+                        >
+                          الجبن
+                        </p>
+                        <p class="text-[7px] md:text-[16px]">
+                          هذا النص هو مثال لنص يمكن أن يستبدل في نفس المساحة،
+                          لقد تم
+                        </p>
+                        <a href="flavorcategoriesEn.html">
+                          <button
+                            class="bg-[#FFFFFF0D] rounded-sm md:rounded-lg py-1 px-[10px] border border-[#FFFFFF52] text-[7px] md:text-xl"
+                          >
+                            عرض النكهات
+                          </button>
+                        </a>
+                      </div>
+                    </div>
+                  </div>
+                  <div
+                    id="flavor-slide"
+                    class="swiper-slide flex items-center justify-center relative"
+                  >
+                    <div id="active-img" class="absolute top-0 z-10">
+                      <div
+                        class="bg-[#292929] p-4 rounded-full text-center h-[90px] sm:h-[130px] md:h-[165px] lg:h-[220px] aspect-square flex flex-col justify-center items-center"
+                      >
+                        <img
+                          class="w-[60px] md:w-[151px]"
+                          src="./assets/logos/cheese-wedge-svgrepo-com.svg"
+                          alt=""
+                        />
+                      </div>
+                    </div>
+                    <div
+                      id="not-active-img"
+                      class="bg-[#292929] p-4 rounded-full text-center h-[60px] sm:h-[70px] md:h-[130px] lg:h-[150px] aspect-square flex flex-col justify-center items-center"
+                    >
+                      <img
+                        class="w-[50px] md:w-[75px]"
+                        src="./assets/logos/cheese-wedge-svgrepo-com.svg"
+                        alt=""
+                      />
+                      <p
+                        class="font-medium text-[#7F7F7F] text-[8px] md:text-lg"
+                      >
+                        الفلفل
+                      </p>
+                    </div>
+                    <div
+                      id="swiper-item-description"
+                      class="p-4 md:p-6 lg:p-5 flex flex-col justify-center items-center mt-12 sm:mt-20 md:mt-24 lg:mt-32"
+                    >
+                      <div
+                        class="flex flex-col justify-center items-center text-center gap-3 pt-8 sm:pt-12 lg:pt-20 lg:pb-8"
+                      >
+                        <p
+                          class="text-[10px] font-bold md:text-[24px] text-[#F26B21]"
+                        >
+                          الجبن
+                        </p>
+                        <p class="text-[7px] md:text-[16px]">
+                          هذا النص هو مثال لنص يمكن أن يستبدل في نفس المساحة،
+                          لقد تم
+                        </p>
+                        <a href="flavorcategoriesEn.html">
+                          <button
+                            class="bg-[#FFFFFF0D] rounded-sm md:rounded-lg py-1 px-[10px] border border-[#FFFFFF52] text-[7px] md:text-xl"
+                          >
+                            عرض النكهات
+                          </button>
+                        </a>
+                      </div>
+                    </div>
+                  </div>
+                  <div
+                    id="flavor-slide"
+                    class="swiper-slide flex items-center justify-center relative"
+                  >
+                    <div id="active-img" class="absolute top-0 z-10">
+                      <div
+                        class="bg-[#292929] p-4 rounded-full text-center h-[90px] sm:h-[130px] md:h-[165px] lg:h-[220px] aspect-square flex flex-col justify-center items-center"
+                      >
+                        <img
+                          class="w-[60px] md:w-[151px]"
+                          src="./assets/logos/cheese-wedge-svgrepo-com.svg"
+                          alt=""
+                        />
+                      </div>
+                    </div>
+                    <div
+                      id="not-active-img"
+                      class="bg-[#292929] p-4 rounded-full text-center h-[60px] sm:h-[70px] md:h-[130px] lg:h-[150px] aspect-square flex flex-col justify-center items-center"
+                    >
+                      <img
+                        class="w-[50px] md:w-[75px]"
+                        src="./assets/logos/cheese-wedge-svgrepo-com.svg"
+                        alt=""
+                      />
+                      <p
+                        class="font-medium text-[#7F7F7F] text-[8px] md:text-lg"
+                      >
+                        الفلفل
+                      </p>
+                    </div>
+                    <div
+                      id="swiper-item-description"
+                      class="p-4 md:p-6 lg:p-5 flex flex-col justify-center items-center mt-12 sm:mt-20 md:mt-24 lg:mt-32"
+                    >
+                      <div
+                        class="flex flex-col justify-center items-center text-center gap-3 pt-8 sm:pt-12 lg:pt-20 lg:pb-8"
+                      >
+                        <p
+                          class="text-[10px] font-bold md:text-[24px] text-[#F26B21]"
+                        >
+                          الجبن
+                        </p>
+                        <p class="text-[7px] md:text-[16px]">
+                          هذا النص هو مثال لنص يمكن أن يستبدل في نفس المساحة،
+                          لقد تم
+                        </p>
+                        <a href="flavorcategoriesEn.html">
+                          <button
+                            class="bg-[#FFFFFF0D] rounded-sm md:rounded-lg py-1 px-[10px] border border-[#FFFFFF52] text-[7px] md:text-xl"
+                          >
+                            عرض النكهات
+                          </button>
+                        </a>
+                      </div>
+                    </div>
+                  </div>
+                  <div
+                    id="flavor-slide"
+                    class="swiper-slide flex items-center justify-center relative"
+                  >
+                    <div id="active-img" class="absolute top-0 z-10">
+                      <div
+                        class="bg-[#292929] p-4 rounded-full text-center h-[90px] sm:h-[130px] md:h-[165px] lg:h-[220px] aspect-square flex flex-col justify-center items-center"
+                      >
+                        <img
+                          class="w-[60px] md:w-[151px]"
+                          src="./assets/logos/cheese-wedge-svgrepo-com.svg"
+                          alt=""
+                        />
+                      </div>
+                    </div>
+                    <div
+                      id="not-active-img"
+                      class="bg-[#292929] p-4 rounded-full text-center h-[60px] sm:h-[70px] md:h-[130px] lg:h-[150px] aspect-square flex flex-col justify-center items-center"
+                    >
+                      <img
+                        class="w-[50px] md:w-[75px]"
+                        src="./assets/logos/cheese-wedge-svgrepo-com.svg"
+                        alt=""
+                      />
+                      <p
+                        class="font-medium text-[#7F7F7F] text-[8px] md:text-lg"
+                      >
+                        الفلفل
+                      </p>
+                    </div>
+                    <div
+                      id="swiper-item-description"
+                      class="p-4 md:p-6 lg:p-5 flex flex-col justify-center items-center mt-12 sm:mt-20 md:mt-24 lg:mt-32"
+                    >
+                      <div
+                        class="flex flex-col justify-center items-center text-center gap-3 pt-8 sm:pt-12 lg:pt-20 lg:pb-8"
+                      >
+                        <p
+                          class="text-[10px] font-bold md:text-[24px] text-[#F26B21]"
+                        >
+                          الجبن
+                        </p>
+                        <p class="text-[7px] md:text-[16px]">
+                          هذا النص هو مثال لنص يمكن أن يستبدل في نفس المساحة،
+                          لقد تم
+                        </p>
+                        <a href="flavorcategoriesEn.html">
+                          <button
+                            class="bg-[#FFFFFF0D] rounded-sm md:rounded-lg py-1 px-[10px] border border-[#FFFFFF52] text-[7px] md:text-xl"
+                          >
+                            عرض النكهات
+                          </button>
+                        </a>
+                      </div>
+                    </div>
+                  </div>
+
+                  <div
+                    id="flavor-slide"
+                    class="swiper-slide flex items-center justify-center relative"
+                  >
+                    <div id="active-img" class="absolute top-0 z-10">
+                      <div
+                        class="bg-[#292929] p-4 rounded-full text-center h-[90px] sm:h-[130px] md:h-[165px] lg:h-[220px] aspect-square flex flex-col justify-center items-center"
+                      >
+                        <img
+                          class="w-[60px] md:w-[151px]"
+                          src="./assets/logos/cheese-wedge-svgrepo-com.svg"
+                          alt=""
+                        />
+                      </div>
+                    </div>
+                    <div
+                      id="not-active-img"
+                      class="bg-[#292929] p-4 rounded-full text-center h-[60px] sm:h-[70px] md:h-[130px] lg:h-[150px] aspect-square flex flex-col justify-center items-center"
+                    >
+                      <img
+                        class="w-[50px] md:w-[75px]"
+                        src="./assets/logos/cheese-wedge-svgrepo-com.svg"
+                        alt=""
+                      />
+                      <p
+                        class="font-medium text-[#7F7F7F] text-[8px] md:text-lg"
+                      >
+                        الفلفل
+                      </p>
+                    </div>
+                    <div
+                      id="swiper-item-description"
+                      class="p-4 md:p-6 lg:p-5 flex flex-col justify-center items-center mt-12 sm:mt-20 md:mt-24 lg:mt-32"
+                    >
+                      <div
+                        class="flex flex-col justify-center items-center text-center gap-3 pt-8 sm:pt-12 lg:pt-20 lg:pb-8"
+                      >
+                        <p
+                          class="text-[10px] font-bold md:text-[24px] text-[#F26B21]"
+                        >
+                          الجبن
+                        </p>
+                        <p class="text-[7px] md:text-[16px]">
+                          هذا النص هو مثال لنص يمكن أن يستبدل في نفس المساحة،
+                          لقد تم
+                        </p>
+                        <a href="flavorcategoriesEn.html">
+                          <button
+                            class="bg-[#FFFFFF0D] rounded-sm md:rounded-lg py-1 px-[10px] border border-[#FFFFFF52] text-[7px] md:text-xl"
+                          >
+                            عرض النكهات
+                          </button>
+                        </a>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+
+                <button
+                  class="absolute top-[62%] left-[32%] lg:left-[35%] z-10 button-prev bg-[#FFFFFF1A] md:w-12 aspect-square rounded-full p-2 md:px-2 md:py-3 border border-[#FFFFFF47]"
+                >
+                  <img
+                    class="w-2 md:w-4 lg:w-5 m-auto"
+                    src="./assets/logos/Vectorleft.svg"
+                    alt=""
+                  />
+                </button>
+                <button
+                  class="absolute top-[62%] right-[32%] lg:right-[35%] z-10 button-next bg-[#FFFFFF1A] md:w-12 aspect-square rounded-full p-2 md:px-2 md:py-3 border border-[#FFFFFF47]"
+                >
+                  <img
+                    class="w-2 md:w-4 lg:w-5 m-auto"
+                    src="./assets/logos/Vectorright.svg"
+                    alt=""
+                  />
+                </button>
+
+                <div
+                  class="w-[20.5%] md:w-[20%] h-[71%] sm:h-[70%] lg:w-[16.1%] lg:h-[322px] absolute top-[27%] left-[40%] sm:left-[40%] lg:left-[42%] bg-[rgba(239,239,239,0.1)] backdrop-blur-md border border-[#FFFFFF52] rounded-[18px] p-2 md:p-3 lg:p-5 flex flex-col justify-center items-center"
+                ></div>
+              </div>
+              <div class="flex justify-center p-4 lg:p-10">
+                <a href="flavorcategoriesEn.html">
+                  <div class="flex gap-3">
+                    <p class="text-[12px] sm:text-2xl">عرض الكل</p>
+                    <img
+                      class="showall w-3 sm:w-6"
+                      src="./assets/logos/Vectorright.svg"
+                      alt=""
+                    /></div
+                ></a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- special flavors -->
+      <section class="bg-[#1C1C1C]">
+        <img
+          class="w-full mt-[-5px] md:mt-0 lg:-mt-3"
+          src="./assets/logos/aboutus lines.svg"
+          alt=""
+        />
+        <div class="flex flex-col items-center py-3">
+          <p class="text-[24px] md:text-[40px] font-bold">نكهات خاصة</p>
+          <img
+            class="mt-[-10px] md:mt-[-20px] w-16 md:w-auto"
+            src="./assets/logos/sectionsline.svg"
+            alt=""
+          />
+        </div>
+        <div class="flex items-center flex-col-reverse md:flex-row">
+          <div
+            class="w-[90%] md:w-[60%] lg:w-[40%] flex flex-col justify-center md:gap-7 lg:gap-9 md:p-12 lg:p-16"
+          >
+            <div
+              class="hidden md:block bg-[#EFEFEF0F] border border-[#FFFFFF52] rounded-[18px] p-3"
+            >
+              <p
+                class="md:text-[32px] font-bold text-[#F26B21] md:px-4 md:pt-4"
+              >
+                طبق إندومي بنكهاتنا الخاصة
+              </p>
+              <p class="md:text-2xl md:p-4">
+                هذا النص هو مثال لنص يمكن أن يستبدل في نفس المساحة، لقد تم
+                توليد هذا النص من مولد النص العربى، حيث يمكنك أن تولد مثل هذا
+                النص
+              </p>
+              <a href="">
+                <button
+                  class="p-2 text-[#F26B21] bg-[#F26B210A] border border-[#F26B21] rounded-lg md:mx-4"
+                >
+                  عرض المزيد
+                </button>
+              </a>
+            </div>
+            <div class="block md:hidden p-3 text-center py-5">
+              <p class="text-xl font-bold text-[#F26B21]">
+                طبق إندومي بنكهاتنا الخاصة
+              </p>
+              <p class="text-sm p-4">
+                هذا النص هو مثال لنص يمكن أن يستبدل في نفس المساحة، لقد تم
+                توليد هذا النص من مولد النص العربى، حيث يمكنك أن تولد مثل هذا
+                النص
+              </p>
+              <a href="">
+                <button
+                  class="p-2 text-[#F26B21] bg-[#F26B210A] border border-[#F26B21] rounded-lg md:mx-4"
+                >
+                  عرض المزيد
+                </button>
+              </a>
+            </div>
+            <div>
+              <div class="swiper mySwiper2">
+                <div class="swiper-wrapper">
+                  <div class="swiper-slide flex justify-center">
+                    <div
+                      class="hover:bg-[#F26B21] bg-[#D3D3D3] rounded-full p-2 text-[#919191] hover:text-[white] flex flex-col justify-center items-center w-[70px] sm:w-[91px]"
+                    >
+                      <a href="flavorpageEn.html">
+                        <div
+                          class="rounded-full bg-[#E1E1E1] flex justify-center items-center p-[10px]"
+                        >
+                          <img
+                            class="w-[35px] lg:w-[45px]"
+                            src="./assets/logos/nodels.svg"
+                            alt=""
+                          />
+                        </div>
+                      </a>
+                      <a href="flavorpageEn.html">
+                        <p class="text-sm md:text-lg font-bold pt-3 pb-5">
+                          شيبس
+                        </p>
+                      </a>
+                    </div>
+                  </div>
+                  <div class="swiper-slide flex justify-center">
+                    <div
+                      class="hover:bg-[#F26B21] bg-[#D3D3D3] rounded-full p-2 text-[#919191] hover:text-[white] flex flex-col justify-center items-center w-[70px] sm:w-[91px]"
+                    >
+                      <a href="flavorpageEn.html">
+                        <div
+                          class="rounded-full bg-[#E1E1E1] flex justify-center items-center p-[10px]"
+                        >
+                          <img
+                            class="w-[35px] lg:w-[45px]"
+                            src="./assets/logos/nodels.svg"
+                            alt=""
+                          />
+                        </div>
+                      </a>
+                      <a href="flavorpageEn.html">
+                        <p class="text-sm md:text-lg font-bold pt-3 pb-5">
+                          شيبس
+                        </p>
+                      </a>
+                    </div>
+                  </div>
+                  <div class="swiper-slide flex justify-center">
+                    <div
+                      class="hover:bg-[#F26B21] bg-[#D3D3D3] rounded-full p-2 text-[#919191] hover:text-[white] flex flex-col justify-center items-center w-[70px] sm:w-[91px]"
+                    >
+                      <a href="flavorpageEn.html">
+                        <div
+                          class="rounded-full bg-[#E1E1E1] flex justify-center items-center p-[10px]"
+                        >
+                          <img
+                            class="w-[35px] lg:w-[45px]"
+                            src="./assets/logos/nodels.svg"
+                            alt=""
+                          />
+                        </div>
+                      </a>
+                      <a href="flavorpageEn.html">
+                        <p class="text-sm md:text-lg font-bold pt-3 pb-5">
+                          شيبس
+                        </p>
+                      </a>
+                    </div>
+                  </div>
+                  <div class="swiper-slide flex justify-center">
+                    <div
+                      class="hover:bg-[#F26B21] bg-[#D3D3D3] rounded-full p-2 text-[#919191] hover:text-[white] flex flex-col justify-center items-center w-[70px] sm:w-[91px]"
+                    >
+                      <a href="flavorpageEn.html">
+                        <div
+                          class="rounded-full bg-[#E1E1E1] flex justify-center items-center p-[10px]"
+                        >
+                          <img
+                            class="w-[35px] lg:w-[45px]"
+                            src="./assets/logos/nodels.svg"
+                            alt=""
+                          />
+                        </div>
+                      </a>
+                      <a href="flavorpageEn.html">
+                        <p class="text-sm md:text-lg font-bold pt-3 pb-5">
+                          شيبس
+                        </p>
+                      </a>
+                    </div>
+                  </div>
+                  <div class="swiper-slide flex justify-center">
+                    <div
+                      class="hover:bg-[#F26B21] bg-[#D3D3D3] rounded-full p-2 text-[#919191] hover:text-[white] flex flex-col justify-center items-center w-[70px] sm:w-[91px]"
+                    >
+                      <a href="flavorpageEn.html">
+                        <div
+                          class="rounded-full bg-[#E1E1E1] flex justify-center items-center p-[10px]"
+                        >
+                          <img
+                            class="w-[35px] lg:w-[45px]"
+                            src="./assets/logos/nodels.svg"
+                            alt=""
+                          />
+                        </div>
+                      </a>
+                      <a href="flavorpageEn.html">
+                        <p class="text-sm md:text-lg font-bold pt-3 pb-5">
+                          شيبس
+                        </p>
+                      </a>
+                    </div>
+                  </div>
+                </div>
+                <div class="swiper-pagination"></div>
+              </div>
+            </div>
+          </div>
+          <div
+            class="w-[90%] md:w-[40%] lg:w-[60%] flex items-center justify-center relative"
+          >
+            <img
+              class="relative z-10"
+              src="./assets/img/potatoplate.png"
+              alt=""
+            />
+            <img class="absolute" src="./assets/logos/Group 43.svg" alt="" />
+            <img
+              class="absolute bottom-[-23px]"
+              src="./assets/logos/Ellipse 144.png"
+              alt=""
+            />
+          </div>
+        </div>
+      </section>
+      <!-- flavors -->
+      <section class="bg-[#1C1C1C] pt-12 md:pt-28">
+        <div class="relative flex flex-col items-center py-3 md:pb-16">
+          <p class="text-[24px] md:text-[40px] font-bold">النكهات</p>
+          <img
+            class="mt-[-10px] md:mt-[-20px] w-16 md:w-auto"
+            src="./assets/logos/sectionsline.svg"
+            alt=""
+          />
+          <p class="text-[10px] md:text-2xl font-medium pt-3">
+            نبحث دائماً عن المذاق الفريد، ونختار مكوناتنا بعناية لنمنحكم لحظات
+            لا تُنسى.
+          </p>
+          <img
+            class="absolute w-[40px] h-[72px] md:w-[159px] md:h-[220px] bottom-0 right-0"
+            src="./assets/logos/لاتىنةو 3.svg"
+            alt=""
+          />
+          <img
+            class="absolute w-[40px] h-[72px] md:w-[159px] md:h-[220px] bottom-0 left-0"
+            src="./assets/logos/لاتىنةو 4.svg"
+            alt=""
+          />
+        </div>
+        <div
+          class="swiper-section2 bg-[url('./assets/img/flavors2background.png')] bg-cover bg-center"
+        >
+          <div class="w-full h-full">
+            <!-- swiper  -->
+            <div class="containe w-full h-full">
+              <div class="swiper mySwiper3 w-full lg:h-full">
+                <div class="swiper-wrapper">
+                  <div
+                    id="flavor-slide2"
+                    class="swiper-slide flex items-center justify-center relative"
+                  >
+                    <div id="active-img2" class="absolute top-0 z-10">
+                      <div
+                        class="bg-[#292929] p-4 rounded-full text-center h-[90px] sm:h-[130px] md:h-[165px] lg:h-[220px] aspect-square flex flex-col justify-center items-center"
+                      >
+                        <img
+                          class="w-[60px] md:w-[151px]"
+                          src="./assets/logos/powder.svg"
+                          alt=""
+                        />
+                      </div>
+                    </div>
+                    <div
+                      id="not-active-img2"
+                      class="bg-[#292929] p-4 rounded-full text-center h-[60px] sm:h-[70px] md:h-[130px] lg:h-[150px] aspect-square flex flex-col justify-center items-center"
+                    >
+                      <img
+                        class="w-[50px] md:w-[75px]"
+                        src="./assets/logos/powder.svg"
+                        alt=""
+                      />
+                      <p
+                        class="font-medium text-[#7F7F7F] text-[8px] md:text-lg"
+                      >
+                        اسم النكهة
+                      </p>
+                    </div>
+                    <div
+                      id="swiper-item-description2"
+                      class="p-4 md:p-6 lg:p-5 flex flex-col justify-center items-center mt-12 sm:mt-20 md:mt-24 lg:mt-32"
+                    >
+                      <div
+                        class="flex flex-col justify-center items-center text-center gap-3 pt-8 sm:pt-12 lg:pt-20 lg:pb-8"
+                      >
+                        <p
+                          class="text-[10px] font-bold md:text-[24px] text-[#F26B21]"
+                        >
+                          اسم النكهة
+                        </p>
+                        <p class="text-[8px] font-bold md:text-sm">
+                          كود: #8562346
+                        </p>
+                        <p class="text-[7px] md:text-[16px]">
+                          هذا النص هو مثال لنص يمكن أن يستبدل في نفس المساحة،
+                          لقد تم
+                        </p>
+                      </div>
+                    </div>
+                  </div>
+                  <div
+                    id="flavor-slide2"
+                    class="swiper-slide flex items-center justify-center relative"
+                  >
+                    <div id="active-img2" class="absolute top-0 z-10">
+                      <div
+                        class="bg-[#292929] p-4 rounded-full text-center h-[90px] sm:h-[130px] md:h-[165px] lg:h-[220px] aspect-square flex flex-col justify-center items-center"
+                      >
+                        <img
+                          class="w-[60px] md:w-[151px]"
+                          src="./assets/logos/powder.svg"
+                          alt=""
+                        />
+                      </div>
+                    </div>
+                    <div
+                      id="not-active-img2"
+                      class="bg-[#292929] p-4 rounded-full text-center h-[60px] sm:h-[70px] md:h-[130px] lg:h-[150px] aspect-square flex flex-col justify-center items-center"
+                    >
+                      <img
+                        class="w-[50px] md:w-[75px]"
+                        src="./assets/logos/powder.svg"
+                        alt=""
+                      />
+                      <p
+                        class="font-medium text-[#7F7F7F] text-[8px] md:text-lg"
+                      >
+                        اسم النكهة
+                      </p>
+                    </div>
+                    <div
+                      id="swiper-item-description2"
+                      class="p-4 md:p-6 lg:p-5 flex flex-col justify-center items-center mt-12 sm:mt-20 md:mt-24 lg:mt-32"
+                    >
+                      <div
+                        class="flex flex-col justify-center items-center text-center gap-3 pt-8 sm:pt-12 lg:pt-20 lg:pb-8"
+                      >
+                        <p
+                          class="text-[10px] font-bold md:text-[24px] text-[#F26B21]"
+                        >
+                          اسم النكهة
+                        </p>
+                        <p class="text-[8px] font-bold md:text-sm">
+                          كود: #8562346
+                        </p>
+                        <p class="text-[7px] md:text-[16px]">
+                          هذا النص هو مثال لنص يمكن أن يستبدل في نفس المساحة،
+                          لقد تم
+                        </p>
+                      </div>
+                    </div>
+                  </div>
+                  <div
+                    id="flavor-slide2"
+                    class="swiper-slide flex items-center justify-center relative"
+                  >
+                    <div id="active-img2" class="absolute top-0 z-10">
+                      <div
+                        class="bg-[#292929] p-4 rounded-full text-center h-[90px] sm:h-[130px] md:h-[165px] lg:h-[220px] aspect-square flex flex-col justify-center items-center"
+                      >
+                        <img
+                          class="w-[60px] md:w-[151px]"
+                          src="./assets/logos/powder.svg"
+                          alt=""
+                        />
+                      </div>
+                    </div>
+                    <div
+                      id="not-active-img2"
+                      class="bg-[#292929] p-4 rounded-full text-center h-[60px] sm:h-[70px] md:h-[130px] lg:h-[150px] aspect-square flex flex-col justify-center items-center"
+                    >
+                      <img
+                        class="w-[50px] md:w-[75px]"
+                        src="./assets/logos/powder.svg"
+                        alt=""
+                      />
+                      <p
+                        class="font-medium text-[#7F7F7F] text-[8px] md:text-lg"
+                      >
+                        اسم النكهة
+                      </p>
+                    </div>
+                    <div
+                      id="swiper-item-description2"
+                      class="p-4 md:p-6 lg:p-5 flex flex-col justify-center items-center mt-12 sm:mt-20 md:mt-24 lg:mt-32"
+                    >
+                      <div
+                        class="flex flex-col justify-center items-center text-center gap-3 pt-8 sm:pt-12 lg:pt-20 lg:pb-8"
+                      >
+                        <p
+                          class="text-[10px] font-bold md:text-[24px] text-[#F26B21]"
+                        >
+                          اسم النكهة
+                        </p>
+                        <p class="text-[8px] font-bold md:text-sm">
+                          كود: #8562346
+                        </p>
+                        <p class="text-[7px] md:text-[16px]">
+                          هذا النص هو مثال لنص يمكن أن يستبدل في نفس المساحة،
+                          لقد تم
+                        </p>
+                      </div>
+                    </div>
+                  </div>
+                  <div
+                    id="flavor-slide2"
+                    class="swiper-slide flex items-center justify-center relative"
+                  >
+                    <div id="active-img2" class="absolute top-0 z-10">
+                      <div
+                        class="bg-[#292929] p-4 rounded-full text-center h-[90px] sm:h-[130px] md:h-[165px] lg:h-[220px] aspect-square flex flex-col justify-center items-center"
+                      >
+                        <img
+                          class="w-[60px] md:w-[151px]"
+                          src="./assets/logos/powder.svg"
+                          alt=""
+                        />
+                      </div>
+                    </div>
+                    <div
+                      id="not-active-img2"
+                      class="bg-[#292929] p-4 rounded-full text-center h-[60px] sm:h-[70px] md:h-[130px] lg:h-[150px] aspect-square flex flex-col justify-center items-center"
+                    >
+                      <img
+                        class="w-[50px] md:w-[75px]"
+                        src="./assets/logos/powder.svg"
+                        alt=""
+                      />
+                      <p
+                        class="font-medium text-[#7F7F7F] text-[8px] md:text-lg"
+                      >
+                        اسم النكهة
+                      </p>
+                    </div>
+                    <div
+                      id="swiper-item-description2"
+                      class="p-4 md:p-6 lg:p-5 flex flex-col justify-center items-center mt-12 sm:mt-20 md:mt-24 lg:mt-32"
+                    >
+                      <div
+                        class="flex flex-col justify-center items-center text-center gap-3 pt-8 sm:pt-12 lg:pt-20 lg:pb-8"
+                      >
+                        <p
+                          class="text-[10px] font-bold md:text-[24px] text-[#F26B21]"
+                        >
+                          اسم النكهة
+                        </p>
+                        <p class="text-[8px] font-bold md:text-sm">
+                          كود: #8562346
+                        </p>
+                        <p class="text-[7px] md:text-[16px]">
+                          هذا النص هو مثال لنص يمكن أن يستبدل في نفس المساحة،
+                          لقد تم
+                        </p>
+                      </div>
+                    </div>
+                  </div>
+                  <div
+                    id="flavor-slide2"
+                    class="swiper-slide flex items-center justify-center relative"
+                  >
+                    <div id="active-img2" class="absolute top-0 z-10">
+                      <div
+                        class="bg-[#292929] p-4 rounded-full text-center h-[90px] sm:h-[130px] md:h-[165px] lg:h-[220px] aspect-square flex flex-col justify-center items-center"
+                      >
+                        <img
+                          class="w-[60px] md:w-[151px]"
+                          src="./assets/logos/powder.svg"
+                          alt=""
+                        />
+                      </div>
+                    </div>
+                    <div
+                      id="not-active-img2"
+                      class="bg-[#292929] p-4 rounded-full text-center h-[60px] sm:h-[70px] md:h-[130px] lg:h-[150px] aspect-square flex flex-col justify-center items-center"
+                    >
+                      <img
+                        class="w-[50px] md:w-[75px]"
+                        src="./assets/logos/powder.svg"
+                        alt=""
+                      />
+                      <p
+                        class="font-medium text-[#7F7F7F] text-[8px] md:text-lg"
+                      >
+                        اسم النكهة
+                      </p>
+                    </div>
+                    <div
+                      id="swiper-item-description2"
+                      class="p-4 md:p-6 lg:p-5 flex flex-col justify-center items-center mt-12 sm:mt-20 md:mt-24 lg:mt-32"
+                    >
+                      <div
+                        class="flex flex-col justify-center items-center text-center gap-3 pt-8 sm:pt-12 lg:pt-20 lg:pb-8"
+                      >
+                        <p
+                          class="text-[10px] font-bold md:text-[24px] text-[#F26B21]"
+                        >
+                          اسم النكهة
+                        </p>
+                        <p class="text-[8px] font-bold md:text-sm">
+                          كود: #8562346
+                        </p>
+                        <p class="text-[7px] md:text-[16px]">
+                          هذا النص هو مثال لنص يمكن أن يستبدل في نفس المساحة،
+                          لقد تم
+                        </p>
+                      </div>
+                    </div>
+                  </div>
+                  <div
+                    id="flavor-slide2"
+                    class="swiper-slide flex items-center justify-center relative"
+                  >
+                    <div id="active-img2" class="absolute top-0 z-10">
+                      <div
+                        class="bg-[#292929] p-4 rounded-full text-center h-[90px] sm:h-[130px] md:h-[165px] lg:h-[220px] aspect-square flex flex-col justify-center items-center"
+                      >
+                        <img
+                          class="w-[60px] md:w-[151px]"
+                          src="./assets/logos/powder.svg"
+                          alt=""
+                        />
+                      </div>
+                    </div>
+                    <div
+                      id="not-active-img2"
+                      class="bg-[#292929] p-4 rounded-full text-center h-[60px] sm:h-[70px] md:h-[130px] lg:h-[150px] aspect-square flex flex-col justify-center items-center"
+                    >
+                      <img
+                        class="w-[50px] md:w-[75px]"
+                        src="./assets/logos/powder.svg"
+                        alt=""
+                      />
+                      <p
+                        class="font-medium text-[#7F7F7F] text-[8px] md:text-lg"
+                      >
+                        اسم النكهة
+                      </p>
+                    </div>
+                    <div
+                      id="swiper-item-description2"
+                      class="p-4 md:p-6 lg:p-5 flex flex-col justify-center items-center mt-12 sm:mt-20 md:mt-24 lg:mt-32"
+                    >
+                      <div
+                        class="flex flex-col justify-center items-center text-center gap-3 pt-8 sm:pt-12 lg:pt-20 lg:pb-8"
+                      >
+                        <p
+                          class="text-[10px] font-bold md:text-[24px] text-[#F26B21]"
+                        >
+                          اسم النكهة
+                        </p>
+                        <p class="text-[8px] font-bold md:text-sm">
+                          كود: #8562346
+                        </p>
+                        <p class="text-[7px] md:text-[16px]">
+                          هذا النص هو مثال لنص يمكن أن يستبدل في نفس المساحة،
+                          لقد تم
+                        </p>
+                      </div>
+                    </div>
+                  </div>
+                  <div
+                    id="flavor-slide2"
+                    class="swiper-slide flex items-center justify-center relative"
+                  >
+                    <div id="active-img2" class="absolute top-0 z-10">
+                      <div
+                        class="bg-[#292929] p-4 rounded-full text-center h-[90px] sm:h-[130px] md:h-[165px] lg:h-[220px] aspect-square flex flex-col justify-center items-center"
+                      >
+                        <img
+                          class="w-[60px] md:w-[151px]"
+                          src="./assets/logos/powder.svg"
+                          alt=""
+                        />
+                      </div>
+                    </div>
+                    <div
+                      id="not-active-img2"
+                      class="bg-[#292929] p-4 rounded-full text-center h-[60px] sm:h-[70px] md:h-[130px] lg:h-[150px] aspect-square flex flex-col justify-center items-center"
+                    >
+                      <img
+                        class="w-[50px] md:w-[75px]"
+                        src="./assets/logos/powder.svg"
+                        alt=""
+                      />
+                      <p
+                        class="font-medium text-[#7F7F7F] text-[8px] md:text-lg"
+                      >
+                        اسم النكهة
+                      </p>
+                    </div>
+                    <div
+                      id="swiper-item-description2"
+                      class="p-4 md:p-6 lg:p-5 flex flex-col justify-center items-center mt-12 sm:mt-20 md:mt-24 lg:mt-32"
+                    >
+                      <div
+                        class="flex flex-col justify-center items-center text-center gap-3 pt-8 sm:pt-12 lg:pt-20 lg:pb-8"
+                      >
+                        <p
+                          class="text-[10px] font-bold md:text-[24px] text-[#F26B21]"
+                        >
+                          اسم النكهة
+                        </p>
+                        <p class="text-[8px] font-bold md:text-sm">
+                          كود: #8562346
+                        </p>
+                        <p class="text-[7px] md:text-[16px]">
+                          هذا النص هو مثال لنص يمكن أن يستبدل في نفس المساحة،
+                          لقد تم
+                        </p>
+                      </div>
+                    </div>
+                  </div>
+
+                  <!--  -->
+                </div>
+
+                <button
+                  class="absolute top-[62%] left-[32%] lg:left-[35%] z-10 button-prev2 bg-[#FFFFFF1A] md:w-12 aspect-square rounded-full p-2 md:px-2 md:py-3 border border-[#FFFFFF47]"
+                >
+                  <img
+                    class="w-2 md:w-4 lg:w-5 m-auto"
+                    src="./assets/logos/Vectorleft.svg"
+                    alt=""
+                  />
+                </button>
+                <button
+                  class="absolute top-[62%] right-[32%] lg:right-[35%] z-10 button-next2 bg-[#FFFFFF1A] md:w-12 aspect-square rounded-full p-2 md:px-2 md:py-3 border border-[#FFFFFF47]"
+                >
+                  <img
+                    class="w-2 md:w-4 lg:w-5 m-auto"
+                    src="./assets/logos/Vectorright.svg"
+                    alt=""
+                  />
+                </button>
+                <div
+                  class="w-[20.5%] md:w-[20%] h-[71%] sm:h-[70%] lg:w-[16.1%] lg:h-[290px] absolute top-[27%] left-[40%] sm:left-[40%] lg:left-[42%] bg-[rgba(239,239,239,0.1)] backdrop-blur-md border border-[#FFFFFF52] rounded-[18px] p-2 md:p-3 lg:p-5 flex flex-col justify-center items-center"
+                ></div>
+              </div>
+              <div class="flex justify-center p-4 lg:p-10">
+                <a href="flavorsEn.html">
+                  <div class="flex gap-3">
+                    <p class="text-[12px] sm:text-2xl">عرض الكل</p>
+                    <img
+                      class="w-3 sm:w-6"
+                      src="./assets/logos/Vectorright.svg"
+                      alt=""
+                    /></div
+                ></a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- Our grades -->
+      <section class="bg-[#15271E] relative">
+        <img
+          class="hidden lg:block absolute top-[76px] left-[103px]"
+          src="./assets/logos/pngwing.com (14) 1.svg"
+          alt=""
+        />
+        <img
+          class="w-full mt-[-5px] md:mt-0 lg:-mt-3"
+          src="./assets/logos/aboutus lines reverse.svg"
+        />
+        <div class="w-full text-center pt-6 pb-8 md:pt-[80px] md:pb-[68px]">
+          <p class="font-bold text-[#F26B21] text-[16px] md:text-[40px]">
+            شهاداتنا
+          </p>
+        </div>
+        <div>
+          <div class="swiper mySwiper4">
+            <div class="swiper-wrapper pl-4 lg:pl-0">
+              <div class="swiper-slide grades-slide flex justify-center">
+                <div class="relative w-auto h-auto">
+                  <img src="./assets/img/hexa.png" alt="" />
+                  <div
+                    class="flex absolute z-10 inset-0 justify-center items-center"
+                  >
+                    <img
+                      class="p-4 sm:p-8 md:p-4"
+                      src="./assets/img/iso9001.png"
+                      alt=""
+                    />
+                  </div>
+                </div>
+              </div>
+              <div class="swiper-slide grades-slide flex justify-center">
+                <div class="relative w-auto h-auto">
+                  <img src="./assets/img/hexa.png" alt="" />
+                  <div
+                    class="flex absolute z-10 inset-0 justify-center items-center"
+                  >
+                    <img
+                      class="p-4 sm:p-8 md:p-4"
+                      src="./assets/img/iso.png"
+                      alt=""
+                    />
+                  </div>
+                </div>
+              </div>
+              <div class="swiper-slide grades-slide flex justify-center">
+                <div class="relative w-auto h-auto">
+                  <img src="./assets/img/hexa.png" alt="" />
+                  <div
+                    class="flex absolute z-10 inset-0 justify-center items-center"
+                  >
+                    <img
+                      class="p-4 sm:p-8 md:p-4"
+                      src="./assets/img/gmp.png"
+                      alt=""
+                    />
+                  </div>
+                </div>
+              </div>
+              <div class="swiper-slide grades-slide flex justify-center">
+                <div class="relative w-auto h-auto">
+                  <img src="./assets/img/hexa.png" alt="" />
+                  <div
+                    class="flex absolute z-10 inset-0 justify-center items-center"
+                  >
+                    <img
+                      class="p-4 sm:p-8 md:p-4"
+                      src="./assets/img/iso9001.png"
+                      alt=""
+                    />
+                  </div>
+                </div>
+              </div>
+              <div class="swiper-slide grades-slide flex justify-center">
+                <div class="relative w-auto h-auto">
+                  <img src="./assets/img/hexa.png" alt="" />
+                  <div
+                    class="flex absolute z-10 inset-0 justify-center items-center"
+                  >
+                    <img
+                      class="p-4 sm:p-8 md:p-4"
+                      src="./assets/img/iso.png"
+                      alt=""
+                    />
+                  </div>
+                </div>
+              </div>
+              <div class="swiper-slide grades-slide flex justify-center">
+                <div class="relative w-auto h-auto">
+                  <img src="./assets/img/hexa.png" alt="" />
+                  <div
+                    class="flex absolute z-10 inset-0 justify-center items-center"
+                  >
+                    <img
+                      class="p-4 sm:p-8 md:p-4"
+                      src="./assets/img/iso9001.png"
+                      alt=""
+                    />
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="w-full text-center pb-8 mt-14 px-4 md:px-14">
+          <p
+            class="font-bold text-[#F26B21] text-[16px] md:text-[40px] border-t border-[#F26B21] pt-14"
+          >
+            عملاؤنا
+          </p>
+        </div>
+        <div>
+          <div class="swiper mySwiper5">
+            <div class="swiper-wrapper pl-4 lg:pl-0">
+              <div class="swiper-slide clients-slide flex justify-center">
+                <div class="relative w-auto h-auto">
+                  <img src="./assets/img/facto solution.png" alt="" />
+                </div>
+              </div>
+              <div class="swiper-slide clients-slide flex justify-center">
+                <div class="relative w-auto h-auto">
+                  <img src="./assets/img/facto solution.png" alt="" />
+                </div>
+              </div>
+              <div class="swiper-slide clients-slide flex justify-center">
+                <div class="relative w-auto h-auto">
+                  <img src="./assets/img/facto solution.png" alt="" />
+                </div>
+              </div>
+              <div class="swiper-slide clients-slide flex justify-center">
+                <div class="relative w-auto h-auto">
+                  <img src="./assets/img/facto solution.png" alt="" />
+                </div>
+              </div>
+              <div class="swiper-slide clients-slide flex justify-center">
+                <div class="relative w-auto h-auto">
+                  <img src="./assets/img/facto solution.png" alt="" />
+                </div>
+              </div>
+              <div class="swiper-slide clients-slide flex justify-center">
+                <div class="relative w-auto h-auto">
+                  <img src="./assets/img/facto solution.png" alt="" />
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="flex justify-center p-8">
+          <a href="ourclientsEn.html">
+            <div class="flex gap-3">
+              <p class="text-[12px] sm:text-2xl">عرض الكل</p>
+              <img
+                class="w-3 sm:w-6"
+                src="./assets/logos/Vectorright.svg"
+                alt=""
+              /></div
+          ></a>
+        </div>
+      </section>
+      <!-- gallery section -->
+      <section class="bg-[#1C1C1C]">
+        <div class="flex flex-col items-center pt-16 py-3">
+          <p class="text-[24px] md:text-[40px] font-bold">معرض الصور</p>
+          <img
+            class="mt-[-10px] md:mt-[-20px] w-16 md:w-auto"
+            src="./assets/logos/sectionsline.svg"
+            alt=""
+          />
+        </div>
+
+        <div
+          class="bg-[#EFEFEF0F] border border-[#FFFFFF52] backdrop-blur-sm rounded-[18px] mx-4 md:mx-16 my-3 md:my-12 p-3 md:p-9"
+        >
+          <div class="grid grid-cols-10 sm:grid-cols-12 gap-2 md:gap-[14px]">
+            <div class="col-span-6 flex flex-col gap-2 md:gap-[14px]">
+              <img
+                class="h-full w-full"
+                src="./assets/img/galeryimg1.png"
+                alt=""
+              />
+              <img
+                class="h-full w-full"
+                src="./assets/img/galeryimg1.png"
+                alt=""
+              />
+            </div>
+            <div class="hidden sm:flex sm:col-span-3 flex-col gap-[14px]">
+              <img
+                class="h-full w-full"
+                src="./assets/img/galeryimg2.png"
+                alt=""
+              />
+              <img
+                class="h-full w-full"
+                src="./assets/img/galeryimg2.png"
+                alt=""
+              />
+            </div>
+            <div class="col-span-4 sm:col-span-3">
+              <img
+                class="w-full h-full"
+                src="./assets/img/galeryimg3.png"
+                alt=""
+              />
+            </div>
+          </div>
+          <div
+            class="grid grid-cols-12 sm:grid-cols-11 gap-2 md:gap-[14px] pt-2 md:pt-[14px]"
+          >
+            <div class="col-span-4 sm:col-span-3">
+              <img
+                class="h-full w-full"
+                src="./assets/img/galeryimg4.png"
+                alt=""
+              />
+            </div>
+            <div class="col-span-4">
+              <img
+                class="h-full w-full"
+                src="./assets/img/galeryimg5.png"
+                alt=""
+              />
+            </div>
+            <div class="col-span-4">
+              <img
+                class="h-full w-full"
+                src="./assets/img/galeryimg5.png"
+                alt=""
+              />
+            </div>
+          </div>
+        </div>
+        <a href="photogalleryEn.html">
+          <div class="flex justify-center pb-3">
+            <button
+              class="bg-[#FFFFFF14] border rounded-[8px] md:rounded-[14px] flex justify-center items-center w-[55%] md:w-[45%] py-2 my-3"
+            >
+              <div class="flex gap-4 relative">
+                <p class="md:font-bold md:text-[24px] text-[14px] font-medium">
+                  عرض جيمع الصور
+                </p>
+                <img
+                  class="absolute top-[29px] right-[25px] sm:right-[40px] sm:top-[48px] md:top-[57px]"
+                  src="./assets/logos/95d0bdfd-6f8b-4e6c-ab2b-858dceff32ec.svg"
+                  alt=""
+                />
+              </div>
+            </button>
+          </div>
+        </a>
+      </section>
+      <!-- Event section -->
+      <section class="bg-[#1C1C1C] flex flex-col items-center">
+        <div class="h-full w-full grid grid-cols-12 gap-4 p-4 md:p-14">
+          <div class="relative col-span-6 md:col-span-6 flex justify-center">
+            <img src="./assets/logos/gradient img.svg" alt="" />
+
+            <div
+              class="flex absolute z-10 inset-0 flex-col justify-center items-start lg:pr-9"
+            >
+              <p class="font-bold text-[18px] md:text-[24px] lg:text-[40px]">
+                <span class="text-[#F26B21]"> فعالية الأسبوع </span>
+                مفاجآت كبرى والكثير من
+                <span class="text-[#F26B21]">العروض</span>
+              </p>
+              <p class="text-[12px] md:text-[18px] lg:text-[24px]">
+                هذا النص هو مثال لنص يمكن أن يستبدل في نفس المساحة، لقد تم
+                توليد هذا النص من مولد النص
+              </p>
+              <div
+                class="hidden lg:flex bg-[#EFEFEF1A] border border-[#FFFFFF52] rounded-[18px] mt-6 p-3 flex-col justify-center items-center"
+              >
+                <div class="flex justify-between items-center w-full">
+                  <div class="flex gap-2">
+                    <img src="./assets/logos/location.svg" alt="" />
+                    <p class="font-medium text-lg">اسطنبول، تركيا</p>
+                  </div>
+                  <div class="flex gap-2">
+                    <img
+                      src="./assets/logos/calendar-svgrepo-com (2) 1.svg"
+                      alt=""
+                    />
+                    <p class="font-medium text-lg">25 مايو 2025</p>
+                  </div>
+                </div>
+                <div class="flex gap-4 max-w-96 h-auto">
+                  <div class="relative">
+                    <!-- Circle Background -->
+                    <svg class="w-full h-full rotate-[-90deg]">
+                      <circle
+                        id="progressCircle4"
+                        cx="50%"
+                        cy="50%"
+                        r="40"
+                        fill="rgba(255, 255, 255, 0.2)"
+                        stroke="#fff"
+                        stroke-width="4"
+                        stroke-dasharray="440"
+                        stroke-dashoffset="440"
+                        stroke-linecap="round"
+                      />
+                    </svg>
+
+                    <!-- Optional content inside the circle -->
+                    <div
+                      class="absolute inset-0 flex flex-col items-center justify-center"
+                    >
+                      <p id="timerText4"></p>
+                      <p>ثواني</p>
+                    </div>
+                  </div>
+
+                  <div class="relative">
+                    <!-- Circle Background -->
+                    <svg class="w-full h-full rotate-[-90deg]">
+                      <circle
+                        id="progressCircle3"
+                        cx="50%"
+                        cy="50%"
+                        r="40"
+                        fill="rgba(255, 255, 255, 0.2)"
+                        stroke="#fff"
+                        stroke-width="4"
+                        stroke-dasharray="440"
+                        stroke-dashoffset="440"
+                        stroke-linecap="round"
+                      />
+                    </svg>
+
+                    <!-- Optional content inside the circle -->
+                    <div
+                      class="absolute inset-0 flex flex-col items-center justify-center"
+                    >
+                      <span id="timerText3"></span>
+                      <p>دقائق</p>
+                    </div>
+                  </div>
+
+                  <div class="relative">
+                    <!-- Circle Background -->
+                    <svg class="w-full h-full rotate-[-90deg]">
+                      <circle
+                        id="progressCircle2"
+                        cx="50%"
+                        cy="50%"
+                        r="40"
+                        fill="rgba(255, 255, 255, 0.2)"
+                        stroke="#fff"
+                        stroke-width="4"
+                        stroke-dasharray="440"
+                        stroke-dashoffset="440"
+                        stroke-linecap="round"
+                      />
+                    </svg>
+
+                    <div
+                      class="absolute inset-0 flex flex-col items-center justify-center"
+                    >
+                      <span id="timerText2"></span>
+                      <p>ساعات</p>
+                    </div>
+                  </div>
+
+                  <div class="relative">
+                    <!-- Circle Background -->
+                    <svg class="w-full h-full rotate-[-90deg]">
+                      <circle
+                        id="progressCircle1"
+                        cx="50%"
+                        cy="50%"
+                        r="40"
+                        fill="rgba(255, 255, 255, 0.2)"
+                        stroke="#fff"
+                        stroke-width="4"
+                        stroke-dasharray="440"
+                        stroke-dashoffset="440"
+                        stroke-linecap="round"
+                      />
+                    </svg>
+                    <!-- Optional content inside the circle -->
+                    <div
+                      class="absolute inset-0 flex flex-col items-center justify-center"
+                    >
+                      <span id="timerText1"></span>
+                      <p>أيام</p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div
+            class="relative col-span-6 md:col-span-6 flex justify-center items-center"
+          >
+            <div>
+              <img src="./assets/logos/gradient img.svg" alt="" />
+
+              <div
+                class="rectangle flex absolute inset-0 top-[-37px] left-[29px] justify-center items-center"
+              >
+                <img src="./assets/logos/Rectangle 18672.svg" alt="" />
+              </div>
+              <div class="flex absolute inset-3 justify-center items-center">
+                <img
+                  class="relative z-10"
+                  src="./assets/img/Rectangle shop.png"
+                  alt=""
+                />
+              </div>
+            </div>
+          </div>
+        </div>
+        <div
+          class="flex lg:hidden md:p-3 flex-col justify-center items-center sm:w-[60%] overflow-x-hidden"
+        >
+          <div class="flex justify-between items-center w-[87%]">
+            <div class="flex gap-2">
+              <img src="./assets/logos/location.svg" alt="" />
+              <p class="font-medium text-lg">اسطنبول، تركيا</p>
+            </div>
+            <div class="flex gap-2">
+              <img src="./assets/logos/calendar-svgrepo-com (2) 1.svg" alt="" />
+              <p class="font-medium text-lg">25 مايو 2025</p>
+            </div>
+          </div>
+          <div class="flex gap-4 max-w-96 h-auto">
+            <div class="relative">
+              <!-- Circle Background -->
+              <svg class="w-full h-full rotate-[-90deg]">
+                <circle
+                  id="progressCircle4"
+                  cx="50%"
+                  cy="50%"
+                  r="40"
+                  fill="rgba(255, 255, 255, 0.2)"
+                  stroke="#fff"
+                  stroke-width="4"
+                  stroke-dasharray="440"
+                  stroke-dashoffset="440"
+                  stroke-linecap="round"
+                />
+              </svg>
+
+              <!-- Optional content inside the circle -->
+              <div
+                class="absolute inset-0 flex flex-col items-center justify-center"
+              >
+                <p id="timerText4"></p>
+                <p>ثواني</p>
+              </div>
+            </div>
+
+            <div class="relative">
+              <!-- Circle Background -->
+              <svg class="w-full h-full rotate-[-90deg]">
+                <circle
+                  id="progressCircle3"
+                  cx="50%"
+                  cy="50%"
+                  r="40"
+                  fill="rgba(255, 255, 255, 0.2)"
+                  stroke="#fff"
+                  stroke-width="4"
+                  stroke-dasharray="440"
+                  stroke-dashoffset="440"
+                  stroke-linecap="round"
+                />
+              </svg>
+
+              <!-- Optional content inside the circle -->
+              <div
+                class="absolute inset-0 flex flex-col items-center justify-center"
+              >
+                <span id="timerText3"></span>
+                <p>دقائق</p>
+              </div>
+            </div>
+
+            <div class="relative">
+              <!-- Circle Background -->
+              <svg class="w-full h-full rotate-[-90deg]">
+                <circle
+                  id="progressCircle2"
+                  cx="50%"
+                  cy="50%"
+                  r="40"
+                  fill="rgba(255, 255, 255, 0.2)"
+                  stroke="#fff"
+                  stroke-width="4"
+                  stroke-dasharray="440"
+                  stroke-dashoffset="440"
+                  stroke-linecap="round"
+                />
+              </svg>
+
+              <div
+                class="absolute inset-0 flex flex-col items-center justify-center"
+              >
+                <span id="timerText2"></span>
+                <p>ساعات</p>
+              </div>
+            </div>
+
+            <div class="relative">
+              <!-- Circle Background -->
+              <svg class="w-full h-full rotate-[-90deg]">
+                <circle
+                  id="progressCircle1"
+                  cx="50%"
+                  cy="50%"
+                  r="40"
+                  fill="rgba(255, 255, 255, 0.2)"
+                  stroke="#fff"
+                  stroke-width="4"
+                  stroke-dasharray="440"
+                  stroke-dashoffset="440"
+                  stroke-linecap="round"
+                />
+              </svg>
+              <!-- Optional content inside the circle -->
+              <div
+                class="absolute inset-0 flex flex-col items-center justify-center"
+              >
+                <span id="timerText1"></span>
+                <p>أيام</p>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="flex justify-center pb-8">
+          <a href="eventsEn.html">
+            <div class="flex gap-3">
+              <p class="text-[12px] sm:text-2xl">عرض المزيد</p>
+              <img
+                class="w-3 sm:w-6"
+                src="./assets/logos/Vectorright.svg"
+                alt=""
+              /></div
+          ></a>
+        </div>
+      </section>
+      <!-- Mobile Menu -->
+      <div
+        id="mobile-menu"
+        class="hidden absolute top-[92px] left-1 w-[197px] rounded-2xl shadow-lg z-50"
+      >
+        <div class="flex flex-col">
+          <div class="border-b border-green-800 p-2">
+            <div class="flex justify-between items-center cursor-pointer">
+              <div class="flex">
+                <img class="w-9" src="./assets/logos/orange.svg" alt="" />
+                <img class="w-20" src="./assets/logos/lazeroma.svg" alt="" />
+              </div>
+              <img
+                id="exit-icon"
+                class="w-6 h-6"
+                src="./assets/logos/exit.svg"
+                alt=""
+              />
+            </div>
+          </div>
+          <div class="flex flex-col pb-3">
+            <div class="flex flex-col gap-4 py-5">
+              <a
+                class="hover:text-[#F26B21] text-[#F26B21] bg-yellow-100 bg-opacity-10 w-full px-3 py-1"
+                href="mainEn.html"
+                >الرئيسية</a
+              >
+              <div
+                onclick="document.getElementById('linkDropdownmobile').classList.toggle('hidden')"
+                class="flex flex-col gap-3 cursor-pointer group px-3 py-1"
+              >
+                <div class="flex gap-1 items-center">
+                  <p class="group-hover:text-[#F26B21]">من نحن</p>
+                  <i
+                    class="text-sm fa-solid fa-chevron-down group-hover:text-[#F26B21]"
+                  ></i>
+                </div>
+                <div
+                  id="linkDropdownmobile"
+                  class="hidden flex flex-col gap-3 md:top-8 md:p-1 rounded-md"
+                >
+                  <a class="hover:text-[#F26B21]" href="aboutusEn.html">
+                    من نحن
+                  </a>
+                  <a class="hover:text-[#F26B21]" href="ourclientsEn.html">
+                    عملاؤنا</a
+                  >
+                  <a class="hover:text-[#F26B21]" href="eventsEn.html">
+                    فعالياتنا</a
+                  >
+                </div>
+              </div>
+              <a
+                class="hover:text-[#F26B21] focus:text-[#F26B21] focus:bg-yellow-100 focus:bg-opacity-10 w-full px-3 py-1"
+                href="flavorcategoriesEn.html"
+              >
+                أصناف النكهات
+              </a>
+              <a
+                class="hover:text-[#F26B21] focus:text-[#F26B21] focus:bg-yellow-100 focus:bg-opacity-10 w-full px-3 py-1"
+                href="flavorsEn.html"
+                >النكهات</a
+              >
+              <a
+                class="hover:text-[#F26B21] focus:text-[#F26B21] focus:bg-yellow-100 focus:bg-opacity-10 w-full px-3 py-1"
+                href="blogEn.html"
+                >المدونة</a
+              >
+            </div>
+            <button
+              class="bg-[#F26B21] rounded-lg font-medium w-[141px] mx-auto"
+            >
+              <a href="contactusEn.html">
+                <div class="flex p-2 gap-2 justify-between">
+                  <p class="sm:text-sm md:text-l lg:text-xl">تواصل معنا</p>
+                  <img src="./assets/logos/phone.svg" alt="" />
+                </div>
+              </a>
+            </button>
+          </div>
+        </div>
+      </div>
+      <!-- search form -->
+      <div
+        id="search-form"
+        class="hidden fixed inset-0 bg-[#00000073] backdrop-blur-lg shadow-lg z-[101] flex justify-center items-center py-8 overflow-y-auto scrollbar-hide"
+      >
+        <div
+          class="relative bg-[#272727B8] backdrop-blur-[20px] border rounded-[14px] md:rounded-[40px] flex flex-col items-center mt-40 sm:mt-60 w-[85%] md:w-[50%]"
+        >
+          <div
+            id="exit-search-icon"
+            class="absolute top-0 left-0 p-3 md:p-4 bg-[#D23030] rounded-tl-[14px] md:rounded-tl-[40px] rounded-br-[14px] md:rounded-br-[28px] cursor-pointer"
+          >
+            <img
+              class="w-[20px] md:w-[41px]"
+              src="./assets/logos/modalexit.svg"
+              alt=""
+            />
+          </div>
+          <div class="p-3 md:p-14 flex flex-col items-center w-full">
+            <div
+              class="border rounded-full bg-[#272727] w-[50%] sm:w-auto pb-9 px-5 flex justify-center items-center -mt-24 md:-mt-40"
+            >
+              <img src="./assets/img/modallogo.png" alt="" />
+            </div>
+            <p class="text-[#F26B21] text-[20px] md:text-[36px] font-bold py-4">
+              عنوان القائمة
+            </p>
+            <div class="flex flex-col justify-end gap-4 py-5 w-full">
+              <input
+                class="bg-[#FFFFFF1A] md:placeholder:text-[24px] placeholder:text-[16px] rounded-xl p-4 w-full"
+                placeholder="الاسم"
+                type="text"
+              />
+              <input
+                class="bg-[#FFFFFF1A] md:placeholder:text-[24px] placeholder:text-[16px] rounded-xl p-4 w-full"
+                placeholder="العنوان"
+                type="text"
+              />
+              <input
+                class="bg-[#FFFFFF1A] md:placeholder:text-[24px] placeholder:text-[16px] rounded-xl p-4 w-full"
+                placeholder="رقم الهاتف"
+                type="text"
+              />
+              <input
+                class="bg-[#FFFFFF1A] md:placeholder:text-[24px] placeholder:text-[16px] rounded-xl p-4 w-full"
+                placeholder="الإيميل"
+                type="email"
+              />
+              <input
+                class="bg-[#FFFFFF1A] md:placeholder:text-[24px] placeholder:text-[16px] rounded-xl p-4 w-full"
+                placeholder="كود النكهة"
+                type="text"
+              />
+              <div class="relative inline-block w-full">
+                <select
+                  class="bg-[#FFFFFF1A] md:placeholder:text-[24px] placeholder:text-[16px] rounded-xl p-4 w-full appearance-none"
+                  type="text"
+                >
+                  <option
+                    class="md:text-[24px] text-[16px] text-[#FFFFFFBF]"
+                    value=""
+                    disabled
+                    selected
+                    hidden
+                  >
+                    نوع المنتج
+                  </option>
+                  <option class="bg-black md:text-[24px] text-[16px]">
+                    نوع المنتج
+                  </option>
+                </select>
+                <div
+                  class="pointer-events-none absolute inset-y-0 right-4 flex items-center pr-3"
+                >
+                  <img src="./assets/logos/downarrow.svg" alt="" />
+                </div>
+              </div>
+            </div>
+            <div class="flex gap-3 md:gap-6 w-full">
+              <button
+                class="md:text-[24px] font-bold text-[18px] bg-[#F26B21] w-full rounded-lg p-2 md:p-4"
+              >
+                تطبيق
+              </button>
+              <button
+                class="md:text-[24px] font-bold text-[18px] bg-transparent w-full text-[#F26B21] border border-[#F26B21] rounded-lg p-2 md:p-4"
+              >
+                إلغاء
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </main>
+    <footer class="bg-[url('./assets/img/footerimg.png')] bg-cover bg-center">
+      <div class="inset-0 bg-[#000000CC]">
+        <div class="grid grid-cols-12">
+          <div class="col-span-4 md:col-span-6">
+            <div class="hidden md:flex flex-col">
+              <div class="hidden md:flex items-center">
+                <img src="./assets/logos/footerlogo.svg" alt="" />
+                <p class="md:text-md lg:text-xl">
+                  هذا النص هو مثال لنص يمكن أن يستبدل في نفس المساحة، لقد تم
+                  توليد هذا النص من مولد النص العربى، حيث يمكنك أن تولد مثل هذا
+                  النص
+                </p>
+              </div>
+              <div class="px-11">
+                <p class="font-medium md:text-lg lg:text-2xl py-4">
+                  اشترك في نشرتنا البريدية ليصلك كل جديد
+                </p>
+                <div class="relative w-full rounded-xl bg-[#FFFFFF66]">
+                  <button
+                    type="submit"
+                    class="absolute h-full right-0 bg-[#F26B21] text-white px-3 py-1 rounded-xl font-bold md:text-lg lg:text-[24px]"
+                  >
+                    اشترك الآن
+                  </button>
+                  <input
+                    type="email"
+                    placeholder="Email"
+                    class="w-full py-2 px-4 bg-transparent rounded-xl"
+                  />
+                </div>
+              </div>
+            </div>
+            <div class="block md:hidden">
+              <div class="flex justify-center">
+                <img class="w-[37px]" src="./assets/logos/orange.svg" alt="" />
+                <img
+                  class="w-[81px]"
+                  src="./assets/logos/lazeroma.svg"
+                  alt=""
+                />
+              </div>
+              <div class="flex flex-col items-center gap-2 pt-2">
+                <div class="flex items-center gap-2">
+                  <div class="bg-[#FFFFFF14] rounded-full p-1">
+                    <img
+                      src="./assets/logos/phone-calling-svgrepo-com.svg"
+                      alt=""
+                    />
+                  </div>
+                  <p class="text-[10px]">info@username.tr</p>
+                </div>
+                <div class="flex items-center gap-2">
+                  <div class="bg-[#FFFFFF14] rounded-full p-1">
+                    <img
+                      class="w-[18px] h-[18px]"
+                      src="./assets/logos/style=bulk.svg"
+                      alt=""
+                    />
+                  </div>
+                  <p class="text-[10px]">+90561224465</p>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div
+            class="col-span-4 md:col-span-3 flex flex-col justify-center items-center"
+          >
+            <p class="font-bold text-[16px] md:text-xl">الصفحات</p>
+
+            <ul class="text-[12px] sm:text-[16px]">
+              <li><a href="mainEn.html">الرئيسية</a></li>
+              <li><a href="aboutusEn.html">من نحن</a></li>
+              <li><a href="flavorcategoriesEn.html">أصناف النكهات</a></li>
+              <li><a href="flavorsEn.html">النكهات</a></li>
+            </ul>
+          </div>
+          <div
+            class="col-span-4 md:col-span-3 flex flex-col justify-center items-center"
+          >
+            <p class="font-bold text-[16px] md:text-xl">روابط مهمة</p>
+
+            <ul class="text-[12px] sm:text-[16px]">
+              <li><a href="blogEn.html">اخر مقالة</a></li>
+              <li><a href="ourclientsEn.html"> عملاؤنا </a></li>
+              <li><a href="eventsEn.html">فعالياتنا</a></li>
+              <li><a href="contactusEn.html">تواصل معنا</a></li>
+            </ul>
+          </div>
+        </div>
+        <div class="mt-3 border-t">
+          <div
+            class="flex w-full justify-between items-center px-[23px] sm:px-[44px] py-7"
+          >
+            <p id="copyrights" class="text-[12px] md:[16px]">
+              © 2025. All rights reserved.
+            </p>
+            <div class="flex gap-2">
+              <div
+                class="rounded-full bg-[#FFFFFF4D] md:bg-[#F26B21] p-1 w-[31px] flex justify-center"
+              >
+                <a href="#">
+                  <i class="fa-brands fa-x-twitter"></i>
+                </a>
+              </div>
+              <div
+                class="rounded-full bg-[#FFFFFF4D] md:bg-[#F26B21] p-1 w-[31px] flex justify-center"
+              >
+                <a href="#">
+                  <i class="fa-brands fa-instagram"></i>
+                </a>
+              </div>
+              <div
+                class="rounded-full bg-[#FFFFFF4D] md:bg-[#F26B21] p-1 w-[31px] flex justify-center"
+              >
+                <a class="m-auto" href="#">
+                  <i class="fa-brands fa-facebook-f"></i>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </footer>
+    <!-- Swiper JS -->
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+
+    <script src="script.js" defer></script>
+  </body>
+</html>

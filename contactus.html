@@ -1,0 +1,860 @@
+<!DOCTYPE html>
+<html lang="ar">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Tajawal:wght@200;300;400;500;700;800;900&display=swap"
+      rel="stylesheet"
+    />
+    <!-- Link Swiper's CSS -->
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css"
+    />
+
+    <script
+      src="https://kit.fontawesome.com/e21b92430b.js"
+      crossorigin="anonymous"
+    ></script>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <title>lezaroma</title>
+  </head>
+  <body class="bg-[#1C1C1C] relative">
+    <header>
+      <nav
+        class="flex justify-between items-center gap-3 bg-[#9595951F] backdrop-blur-md w-full relative z-10"
+      >
+        <div class="flex gap-1 lg:gap-3 pl-2 md:pl-6">
+          <button
+            id="contactus"
+            class="bg-[#F26B21] rounded-lg font-medium hidden md:flex"
+          >
+            <a href="contactus.html">
+              <div class="flex p-2 gap-2">
+                <img class="sm:w-6" src="./assets/logos/phone.svg" alt="" />
+                <p class="sm:text-sm md:text-l lg:text-xl">تواصل معنا</p>
+              </div>
+            </a>
+          </button>
+          <div
+            onclick="document.getElementById('langDropdown').classList.toggle('hidden')"
+            class="relative cursor-pointer group"
+          >
+            <button class="bg-[#FFFFFF1C] rounded-lg font-medium">
+              <div class="flex p-1 lg:p-2 gap-2">
+                <img src="./assets/logos/saudi.svg" alt="" />
+                <p>AR</p>
+              </div>
+            </button>
+            <div
+              id="langDropdown"
+              class="absolute hidden bg-[#FFFFFF1C] rounded-lg font-medium"
+            >
+              <a href="contactusEn.html">
+                <div class="flex p-1 lg:p-2 gap-2 items-center">
+                  <img
+                    class="w-7 h-5 rounded-[3px]"
+                    src="./assets/img/english.jpg"
+                    alt=""
+                  />
+                  <p>EN</p>
+                </div>
+              </a>
+              <a href="contactusTr.html">
+                <div class="flex p-1 lg:p-2 gap-2 items-center">
+                  <img
+                    class="w-7 h-5 rounded-[3px]"
+                    src="./assets/img/turkey.jpg"
+                    alt=""
+                  />
+                  <p>TR</p>
+                </div>
+              </a>
+            </div>
+          </div>
+        </div>
+        <div
+          class="hidden md:flex gap-2 lg:gap-6 sm:text-sm md:text-l lg:text-xl font-medium"
+        >
+          <a
+            class="hover:text-[#F26B21] focus:text-[#F26B21] flex flex-col items-center group"
+            href="blog.html"
+          >
+            <p>المدونة</p>
+            <img
+              src="./assets/logos/line.svg"
+              class="mt-1 hidden group-focus-within:block"
+          /></a>
+          <a
+            class="hover:text-[#F26B21] focus:text-[#F26B21] flex flex-col items-center group"
+            href="flavors.html"
+            ><p>النكهات</p>
+            <img
+              src="./assets/logos/line.svg"
+              class="mt-1 hidden group-focus-within:block"
+          /></a>
+          <a
+            class="hover:text-[#F26B21] focus:text-[#F26B21] flex flex-col items-center group"
+            href="flavorcategories.html"
+          >
+            <p>أصناف النكهات</p>
+
+            <img
+              src="./assets/logos/line.svg"
+              class="mt-1 hidden group-focus-within:block"
+            />
+          </a>
+          <div
+            dir="rtl"
+            onclick="document.getElementById('linkDropdown').classList.toggle('hidden')"
+            class="relative flex gap-1 items-center pb-[17px] cursor-pointer group"
+          >
+            <p class="group-hover:text-[#F26B21]">من نحن</p>
+            <i
+              class="fa-solid fa-chevron-down text-sm group-hover:text-[#F26B21]"
+            ></i>
+            <div
+              id="linkDropdown"
+              class="absolute hidden md:top-8 md:p-1 bg-[#000000CC] w-22 h-24 rounded-md"
+            >
+              <a class="hover:text-[#F26B21]" href="aboutus.html"> من نحن </a>
+              <a class="hover:text-[#F26B21]" href="ourclients.html">
+                عملاؤنا</a
+              >
+              <a class="hover:text-[#F26B21]" href="events.html"> فعالياتنا</a>
+            </div>
+          </div>
+
+          <a
+            class="hover:text-[#F26B21] focus:text-[#F26B21] flex flex-col items-center group"
+            href="main.html"
+          >
+            <p>الرئيسية</p>
+            <img
+              src="./assets/logos/line.svg"
+              class="mt-1 hidden group-focus-within:block"
+            />
+          </a>
+        </div>
+
+        <div
+          class="w-[46.6%] md:w-[29.22%] md:h-[120px] h-[88px] bg-[#242424] [clip-path:polygon(20%_0%,100%_0%,100%_100%,0%_100%)] flex md:justify-center justify-end items-center pr-2"
+        >
+          <img
+            class="pl-7 w-32 lg:w-auto"
+            src="./assets/logos/lazeroma.svg"
+            alt=""
+          />
+
+          <img
+            id="menu-toggle"
+            class="md:hidden cursor-pointer"
+            src="./assets/logos/burgermenu.svg"
+            alt=""
+          />
+        </div>
+      </nav>
+    </header>
+    <main>
+      <section class="bg-[#1C1C1C] relative py-5">
+        <div class="p-4 md:px-16">
+          <div class="flex flex-col items-end">
+            <div>
+              <p class="text-[24px] md:text-[40px] font-bold">تواصل معنا</p>
+              <img
+                class="mt-[-10px] md:mt-[-20px] w-16 md:w-auto"
+                src="./assets/logos/sectionsline.svg"
+                alt=""
+              />
+            </div>
+          </div>
+          <div class="md:grid grid-cols-12">
+            <div class="col-span-7 px-4">
+              <div
+                dir="rtl"
+                class="hidden md:block bg-[#FFF3EA0F] border border-[#FFFFFF80] backdrop-blur rounded-3xl p-8"
+              >
+                <p class="font-bold text-[32px] text-[#F26B21]">سجل الآن</p>
+                <div class="flex flex-col justify-end gap-4 py-9">
+                  <input
+                    dir="rtl"
+                    class="bg-[#FFFFFF1A] placeholder:text-[24px] placeholder:font-light rounded-xl p-4 w-full"
+                    placeholder="الاسم"
+                    type="text"
+                  />
+                  <input
+                    dir="rtl"
+                    class="bg-[#FFFFFF1A] placeholder:text-[24px] placeholder:font-light rounded-xl p-4 w-full"
+                    placeholder="الهاتف"
+                    type="text"
+                  />
+                  <input
+                    dir="rtl"
+                    class="bg-[#FFFFFF1A] placeholder:text-[24px] placeholder:font-light rounded-xl p-4 w-full"
+                    placeholder="البريد الإلكتروني"
+                    type="email"
+                  />
+                  <textarea
+                    dir="rtl"
+                    rows="4"
+                    class="bg-[#FFFFFF1A] placeholder:text-[24px] placeholder:font-light rounded-xl p-4 w-full resize-none"
+                    placeholder="رسالتك"
+                  ></textarea>
+                </div>
+                <button class="rounded-[14px] bg-[#F26B21] px-16 py-2">
+                  <div class="flex gap-3">
+                    <p class="font-bold text-[24px] text-[#FFE5CC]">إرسال</p>
+                    <img src="./assets/logos/send.svg" alt="" />
+                  </div>
+                </button>
+              </div>
+            </div>
+            <div class="col-span-5">
+              <div dir="rtl">
+                <div class="py-3 md:py-11">
+                  <p
+                    class="font-bold text-[16px] md:text-[36px] text-[#F26B21]"
+                  >
+                    تواصل معنا – نحن هنا لخدمتك!
+                  </p>
+                  <p class="text-[14px] md:text-[20px]">
+                    هذا النص هو مثال لنص يمكن أن يستبدل في نفس المساحة، لقد تم
+                    توليد هذا النص من مولد النص العربى، حيث يمكنك أن تولد
+                    مثل هذا النص
+                  </p>
+                </div>
+                <div dir="rtl">
+                  <p class="text-[16px] font-bold md:text-[28px]">
+                    تواصل معنا عبر الرقم:
+                  </p>
+                  <div class="flex gap-2 py-2">
+                    <div
+                      class="w-[18px] h-[18px] md:w-7 md:h-7 bg-[#F26B21] rounded-full flex justify-center items-center"
+                    >
+                      <img
+                        class="w-4 h-4 md:w-auto md:h-auto"
+                        src="./assets/logos/phone-calling.svg"
+                        alt=""
+                      />
+                    </div>
+                    <p class="font-semibold text-[14px] md:text-[20px]">
+                      +90561224465
+                    </p>
+                  </div>
+                </div>
+                <div dir="rtl">
+                  <p class="text-[16px] font-bold md:text-[28px]">
+                    تواصل معنا عبر الواتس اب:
+                  </p>
+                  <div class="flex gap-2 py-2">
+                    <img
+                      class="w-4 h-4 md:w-auto md:h-auto"
+                      src="./assets/logos/whatsapp-symbol-logo-svgrepo-com 1.svg"
+                      alt=""
+                    />
+
+                    <p class="font-semibold text-[14px] md:text-[20px]">
+                      +90561224465
+                    </p>
+                  </div>
+                </div>
+                <div dir="rtl">
+                  <p class="text-[16px] font-bold md:text-[28px]">
+                    تواصل معنا عبر البريد الإلكتروني:
+                  </p>
+                  <div class="flex gap-2 py-2">
+                    <div
+                      class="w-[18px] h-[18px] md:w-7 md:h-7 bg-[#F26B21] rounded-full flex justify-center items-center"
+                    >
+                      <img
+                        class="w-4 h-4 md:w-auto md:h-auto"
+                        src="./assets/logos/email-svgrepo-com (4).svg"
+                        alt=""
+                      />
+                    </div>
+                    <p class="font-semibold text-[14px] md:text-[20px]">
+                      info@Lezaroma.tr
+                    </p>
+                  </div>
+                </div>
+                <div dir="rtl">
+                  <p class="text-[16px] font-bold md:text-[28px]">موقعنا:</p>
+                  <div class="flex gap-2 py-2">
+                    <div
+                      class="w-[18px] h-[18px] md:w-7 md:h-7 bg-[#F26B21] rounded-full flex justify-center items-center"
+                    >
+                      <img
+                        class="w-4 h-4 md:w-auto md:h-auto"
+                        src="./assets/logos/location-pin-svgrepo-com (3) 1.svg"
+                        alt=""
+                      />
+                    </div>
+                    <p class="font-semibold text-[14px] md:text-[20px]">
+                      اسطنبول - تركيا
+                    </p>
+                  </div>
+                </div>
+                <button
+                  class="block md:hidden font-bold bg-[#F26B21] rounded-lg px-11 py-2 mt-4"
+                  id="fixedsearch"
+                >
+                  أرسل رسالتك
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="pr-4 md:pr-16">
+          <div class="flex flex-col items-end">
+            <div>
+              <p class="text-[24px] md:text-[40px] font-bold">وكلاؤنا</p>
+              <img
+                class="mt-[-10px] md:mt-[-20px] w-16 md:w-auto"
+                src="./assets/logos/sectionsline.svg"
+                alt=""
+              />
+            </div>
+          </div>
+          <div>
+            <div class="py-5 pb-20">
+              <div dir="rtl" class="swiper mySwiper9">
+                <div class="swiper-wrapper mt-14">
+                  <div
+                    class="swiper-slide mt-14 flex justify-center items-center"
+                  >
+                    <div
+                      class="bg-[#F4F4F414] border border-[#FFFFFF80] rounded-3xl backdrop-blur-md p-2 md:p-4"
+                    >
+                      <div
+                        class="rounded-full bg-[#EBEBEB] drop-shadow-lg w-fit mb-2 -mt-14"
+                      >
+                        <img src="./assets/img/orangelogo.png" alt="" />
+                      </div>
+                      <div class="flex justify-between">
+                        <p
+                          class="font-bold text-sm md:text-[16px] text-[#F26B21]"
+                        >
+                          اسم الوكيل
+                        </p>
+                        <div class="flex items-center gap-2">
+                          <p class="text-sm font-medium md:text-[16px]">
+                            السعودية
+                          </p>
+                          <img src="./assets/logos/saudi.svg" alt="" />
+                        </div>
+                      </div>
+                      <p class="text-sm font-medium md:text-[16px] py-2">
+                        "هذا النص هو مثال لنص يمكن أن يستبدل في نفس المساحة، لقد
+                        تم توليد هذا النص من مولد النص العربى، حيث يمكنك أن تولد
+                        مثل هذا النص"
+                      </p>
+                      <div class="flex justify-between">
+                        <div class="flex gap-2 py-2">
+                          <div
+                            class="w-[18px] h-[18px] md:w-7 md:h-7 bg-[#FFFFFF2B] rounded-full flex justify-center items-center"
+                          >
+                            <img
+                              class="w-4 h-4 md:w-auto md:h-auto"
+                              src="./assets/logos/phone-calling.svg"
+                              alt=""
+                            />
+                          </div>
+                          <p class="text-[12px] md:text-[16px]">+90561224465</p>
+                        </div>
+                        <div class="flex gap-2 py-2">
+                          <div
+                            class="w-[18px] h-[18px] md:w-7 md:h-7 bg-[#FFFFFF2B] rounded-full flex justify-center items-center"
+                          >
+                            <img
+                              class="w-4 h-4 md:w-auto md:h-auto"
+                              src="./assets/logos/email-svgrepo-com (4).svg"
+                              alt=""
+                            />
+                          </div>
+                          <p class="text-[12px] md:text-[16px]">
+                            info@Lezaroma.tr
+                          </p>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                  <div
+                    class="swiper-slide mt-14 flex justify-center items-center"
+                  >
+                    <div
+                      class="bg-[#F4F4F414] border border-[#FFFFFF80] rounded-3xl backdrop-blur-md p-2 md:p-4"
+                    >
+                      <div
+                        class="rounded-full bg-[#EBEBEB] drop-shadow-lg w-fit mb-2 -mt-14"
+                      >
+                        <img src="./assets/img/orangelogo.png" alt="" />
+                      </div>
+                      <div class="flex justify-between">
+                        <p
+                          class="font-bold text-sm md:text-[16px] text-[#F26B21]"
+                        >
+                          اسم الوكيل
+                        </p>
+                        <div class="flex items-center gap-2">
+                          <p class="text-sm font-medium md:text-[16px]">
+                            السعودية
+                          </p>
+                          <img src="./assets/logos/saudi.svg" alt="" />
+                        </div>
+                      </div>
+                      <p class="text-sm font-medium md:text-[16px] py-2">
+                        "هذا النص هو مثال لنص يمكن أن يستبدل في نفس المساحة، لقد
+                        تم توليد هذا النص من مولد النص العربى، حيث يمكنك أن تولد
+                        مثل هذا النص"
+                      </p>
+                      <div class="flex justify-between">
+                        <div class="flex gap-2 py-2">
+                          <div
+                            class="w-[18px] h-[18px] md:w-7 md:h-7 bg-[#FFFFFF2B] rounded-full flex justify-center items-center"
+                          >
+                            <img
+                              class="w-4 h-4 md:w-auto md:h-auto"
+                              src="./assets/logos/phone-calling.svg"
+                              alt=""
+                            />
+                          </div>
+                          <p class="text-[12px] md:text-[16px]">+90561224465</p>
+                        </div>
+                        <div class="flex gap-2 py-2">
+                          <div
+                            class="w-[18px] h-[18px] md:w-7 md:h-7 bg-[#FFFFFF2B] rounded-full flex justify-center items-center"
+                          >
+                            <img
+                              class="w-4 h-4 md:w-auto md:h-auto"
+                              src="./assets/logos/email-svgrepo-com (4).svg"
+                              alt=""
+                            />
+                          </div>
+                          <p class="text-[12px] md:text-[16px]">
+                            info@Lezaroma.tr
+                          </p>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                  <div
+                    class="swiper-slide mt-14 flex justify-center items-center"
+                  >
+                    <div
+                      class="bg-[#F4F4F414] border border-[#FFFFFF80] rounded-3xl backdrop-blur-md p-2 md:p-4"
+                    >
+                      <div
+                        class="rounded-full bg-[#EBEBEB] drop-shadow-lg w-fit mb-2 -mt-14"
+                      >
+                        <img src="./assets/img/orangelogo.png" alt="" />
+                      </div>
+                      <div class="flex justify-between">
+                        <p
+                          class="font-bold text-sm md:text-[16px] text-[#F26B21]"
+                        >
+                          اسم الوكيل
+                        </p>
+                        <div class="flex items-center gap-2">
+                          <p class="text-sm font-medium md:text-[16px]">
+                            السعودية
+                          </p>
+                          <img src="./assets/logos/saudi.svg" alt="" />
+                        </div>
+                      </div>
+                      <p class="text-sm font-medium md:text-[16px] py-2">
+                        "هذا النص هو مثال لنص يمكن أن يستبدل في نفس المساحة، لقد
+                        تم توليد هذا النص من مولد النص العربى، حيث يمكنك أن تولد
+                        مثل هذا النص"
+                      </p>
+                      <div class="flex justify-between">
+                        <div class="flex gap-2 py-2">
+                          <div
+                            class="w-[18px] h-[18px] md:w-7 md:h-7 bg-[#FFFFFF2B] rounded-full flex justify-center items-center"
+                          >
+                            <img
+                              class="w-4 h-4 md:w-auto md:h-auto"
+                              src="./assets/logos/phone-calling.svg"
+                              alt=""
+                            />
+                          </div>
+                          <p class="text-[12px] md:text-[16px]">+90561224465</p>
+                        </div>
+                        <div class="flex gap-2 py-2">
+                          <div
+                            class="w-[18px] h-[18px] md:w-7 md:h-7 bg-[#FFFFFF2B] rounded-full flex justify-center items-center"
+                          >
+                            <img
+                              class="w-4 h-4 md:w-auto md:h-auto"
+                              src="./assets/logos/email-svgrepo-com (4).svg"
+                              alt=""
+                            />
+                          </div>
+                          <p class="text-[12px] md:text-[16px]">
+                            info@Lezaroma.tr
+                          </p>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                  <div
+                    class="swiper-slide mt-14 flex justify-center items-center"
+                  >
+                    <div
+                      class="bg-[#F4F4F414] border border-[#FFFFFF80] rounded-3xl backdrop-blur-md p-2 md:p-4"
+                    >
+                      <div
+                        class="rounded-full bg-[#EBEBEB] drop-shadow-lg w-fit mb-2 -mt-14"
+                      >
+                        <img src="./assets/img/orangelogo.png" alt="" />
+                      </div>
+                      <div class="flex justify-between">
+                        <p
+                          class="font-bold text-sm md:text-[16px] text-[#F26B21]"
+                        >
+                          اسم الوكيل
+                        </p>
+                        <div class="flex items-center gap-2">
+                          <p class="text-sm font-medium md:text-[16px]">
+                            السعودية
+                          </p>
+                          <img src="./assets/logos/saudi.svg" alt="" />
+                        </div>
+                      </div>
+                      <p class="text-sm font-medium md:text-[16px] py-2">
+                        "هذا النص هو مثال لنص يمكن أن يستبدل في نفس المساحة، لقد
+                        تم توليد هذا النص من مولد النص العربى، حيث يمكنك أن تولد
+                        مثل هذا النص"
+                      </p>
+                      <div class="flex justify-between">
+                        <div class="flex gap-2 py-2">
+                          <div
+                            class="w-[18px] h-[18px] md:w-7 md:h-7 bg-[#FFFFFF2B] rounded-full flex justify-center items-center"
+                          >
+                            <img
+                              class="w-4 h-4 md:w-auto md:h-auto"
+                              src="./assets/logos/phone-calling.svg"
+                              alt=""
+                            />
+                          </div>
+                          <p class="text-[12px] md:text-[16px]">+90561224465</p>
+                        </div>
+                        <div class="flex gap-2 py-2">
+                          <div
+                            class="w-[18px] h-[18px] md:w-7 md:h-7 bg-[#FFFFFF2B] rounded-full flex justify-center items-center"
+                          >
+                            <img
+                              class="w-4 h-4 md:w-auto md:h-auto"
+                              src="./assets/logos/email-svgrepo-com (4).svg"
+                              alt=""
+                            />
+                          </div>
+                          <p class="text-[12px] md:text-[16px]">
+                            info@Lezaroma.tr
+                          </p>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <img
+          class="hidden md:block absolute w-[64px] h-[87px] bottom-0 right-0"
+          src="./assets/logos/لاتىنةو 3.svg"
+          alt=""
+        />
+        <img
+          class="hidden md:block absolute w-[64px] h-[87px] bottom-0 left-0"
+          src="./assets/logos/لاتىنةو 4.svg"
+          alt=""
+        />
+      </section>
+    </main>
+
+    <footer class="bg-[url('./assets/img/footerimg.png')] bg-cover bg-center">
+      <div class="inset-0 bg-[#000000CC]">
+        <div class="grid grid-cols-12">
+          <div
+            dir="rtl"
+            class="col-span-4 md:col-span-3 flex flex-col justify-center items-center"
+          >
+            <p class="font-bold text-[16px] md:text-xl">روابط مهمة</p>
+
+            <ul dir="rtl" class="text-[12px] sm:text-[16px]">
+              <li><a href="blog.html">اخر مقالة</a></li>
+              <li><a href="ourclients.html"> عملاؤنا </a></li>
+              <li><a href="events.html">فعالياتنا</a></li>
+              <li><a href="contactus.html">تواصل معنا</a></li>
+            </ul>
+          </div>
+          <div
+            class="col-span-4 md:col-span-3 flex flex-col justify-center items-center"
+          >
+            <p class="font-bold text-[16px] md:text-xl">الصفحات</p>
+
+            <ul dir="rtl" class="text-[12px] sm:text-[16px]">
+              <li><a href="main.html">الرئيسية</a></li>
+              <li><a href="aboutus.html">من نحن</a></li>
+              <li><a href="flavorcategories.html">أصناف النكهات</a></li>
+              <li><a href="flavors.html">النكهات</a></li>
+            </ul>
+          </div>
+          <div class="col-span-4 md:col-span-6">
+            <div class="hidden md:flex flex-col">
+              <div class="hidden md:flex items-center">
+                <p class="md:text-md lg:text-xl">
+                  هذا النص هو مثال لنص يمكن أن يستبدل في نفس المساحة، لقد تم
+                  توليد هذا النص من مولد النص العربى، حيث يمكنك أن تولد مثل هذا
+                  النص
+                </p>
+                <img src="./assets/logos/footerlogo.svg" alt="" />
+              </div>
+              <div class="px-11">
+                <p class="font-medium md:text-lg lg:text-2xl py-4">
+                  اشترك في نشرتنا البريدية ليصلك كل جديد
+                </p>
+                <div
+                  dir="rtl"
+                  class="relative w-full rounded-xl bg-[#FFFFFF66]"
+                >
+                  <button
+                    type="submit"
+                    class="absolute h-full left-0 bg-[#F26B21] text-white px-3 py-1 rounded-xl font-bold md:text-lg lg:text-[24px]"
+                  >
+                    اشترك الآن
+                  </button>
+                  <input
+                    type="email"
+                    placeholder="البريد الإلكتروني"
+                    class="w-full py-2 px-4 bg-transparent rounded-xl"
+                  />
+                </div>
+              </div>
+            </div>
+            <div class="block md:hidden">
+              <div class="flex justify-center">
+                <img
+                  class="w-[81px]"
+                  src="./assets/logos/lazeroma.svg"
+                  alt=""
+                />
+                <img class="w-[37px]" src="./assets/logos/orange.svg" alt="" />
+              </div>
+              <div class="flex flex-col items-center gap-2 pt-2">
+                <div class="flex items-center gap-2">
+                  <p class="text-[10px]">info@username.tr</p>
+                  <div class="bg-[#FFFFFF14] rounded-full p-1">
+                    <img
+                      src="./assets/logos/phone-calling-svgrepo-com.svg"
+                      alt=""
+                    />
+                  </div>
+                </div>
+                <div class="flex items-center gap-2">
+                  <p class="text-[10px]">+90561224465</p>
+                  <div class="bg-[#FFFFFF14] rounded-full p-1">
+                    <img
+                      class="w-[18px] h-[18px]"
+                      src="./assets/logos/style=bulk.svg"
+                      alt=""
+                    />
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="mt-3 border-t">
+          <div
+            class="flex w-full justify-between items-center px-[23px] sm:px-[44px] py-7"
+          >
+            <p id="copyrights" class="text-[12px] md:[16px]">
+              © 2025. All rights reserved.
+            </p>
+            <div class="flex gap-2">
+              <div
+                class="rounded-full bg-[#FFFFFF4D] md:bg-[#F26B21] p-1 w-[31px] flex justify-center"
+              >
+                <a href="#">
+                  <i class="fa-brands fa-x-twitter"></i>
+                </a>
+              </div>
+              <div
+                class="rounded-full bg-[#FFFFFF4D] md:bg-[#F26B21] p-1 w-[31px] flex justify-center"
+              >
+                <a href="#">
+                  <i class="fa-brands fa-instagram"></i>
+                </a>
+              </div>
+              <div
+                class="rounded-full bg-[#FFFFFF4D] md:bg-[#F26B21] p-1 w-[31px] flex justify-center"
+              >
+                <a class="m-auto" href="#">
+                  <i class="fa-brands fa-facebook-f"></i>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </footer>
+    <!-- Mobile Menu -->
+    <div
+      id="mobile-menu"
+      class="hidden absolute top-[92px] right-1 w-[197px] rounded-2xl shadow-lg z-50"
+    >
+      <div class="flex flex-col">
+        <div class="border-b border-green-800 p-2">
+          <div class="flex justify-between items-center cursor-pointer">
+            <img
+              id="exit-icon"
+              class="w-6 h-6"
+              src="./assets/logos/exit.svg"
+              alt=""
+            />
+            <div class="flex">
+              <img class="w-20" src="./assets/logos/lazeroma.svg" alt="" />
+              <img class="w-9" src="./assets/logos/orange.svg" alt="" />
+            </div>
+          </div>
+        </div>
+        <div class="flex flex-col pb-3">
+          <div class="flex flex-col items-end gap-4 py-5">
+            <a
+              class="hover:text-[#F26B21] focus:text-[#F26B21] focus:bg-yellow-100 focus:bg-opacity-10 w-full text-end px-3 py-1"
+              href="main.html"
+              >الرئيسية</a
+            >
+            <div
+              dir="rtl"
+              onclick="document.getElementById('linkDropdownmobile').classList.toggle('hidden')"
+              class="flex flex-col gap-3 cursor-pointer group px-3 py-1"
+            >
+              <div class="flex gap-1 items-center">
+                <p class="group-hover:text-[#F26B21]">من نحن</p>
+                <i
+                  class="text-sm fa-solid fa-chevron-down group-hover:text-[#F26B21]"
+                ></i>
+              </div>
+              <div
+                id="linkDropdownmobile"
+                class="hidden flex flex-col gap-3 md:top-8 md:p-1 rounded-md"
+              >
+                <a class="hover:text-[#F26B21]" href="aboutus.html"> من نحن </a>
+                <a class="hover:text-[#F26B21]" href="ourclients.html">
+                  عملاؤنا</a
+                >
+                <a class="hover:text-[#F26B21]" href="events.html">
+                  فعالياتنا</a
+                >
+              </div>
+            </div>
+            <a
+              class="hover:text-[#F26B21] focus:text-[#F26B21] focus:bg-yellow-100 focus:bg-opacity-10 w-full text-end px-3 py-1"
+              href="flavorcategories.html"
+            >
+              أصناف النكهات
+            </a>
+            <a
+              class="hover:text-[#F26B21] focus:text-[#F26B21] focus:bg-yellow-100 focus:bg-opacity-10 w-full text-end px-3 py-1"
+              href="flavors.html"
+              >النكهات</a
+            >
+            <a
+              class="hover:text-[#F26B21] focus:text-[#F26B21] focus:bg-yellow-100 focus:bg-opacity-10 w-full text-end px-3 py-1"
+              href="blog.html"
+              >المدونة</a
+            >
+          </div>
+          <button class="bg-[#F26B21] rounded-lg font-medium w-[141px] mx-auto">
+            <a href="contactus.html">
+              <div class="flex p-2 gap-2 justify-between">
+                <img src="./assets/logos/phone.svg" alt="" />
+                <p class="sm:text-sm md:text-l lg:text-xl">تواصل معنا</p>
+              </div>
+            </a>
+          </button>
+        </div>
+      </div>
+    </div>
+    <!-- cotact us form -->
+    <div
+      id="search-form"
+      class="hidden fixed inset-0 bg-[#00000073] backdrop-blur-lg shadow-lg z-[101] flex justify-center items-center py-8 overflow-y-auto scrollbar-hide"
+    >
+      <div
+        dir="rtl"
+        class="relative bg-[#272727B8] backdrop-blur-[20px] border rounded-[14px] md:rounded-[40px] flex flex-col items-center mt-40 sm:mt-60 w-[85%] md:w-[50%]"
+      >
+        <div
+          id="exit-search-icon"
+          class="absolute top-0 left-0 p-3 md:p-4 bg-[#D23030] rounded-tl-[14px] md:rounded-tl-[40px] rounded-br-[14px] md:rounded-br-[28px] cursor-pointer"
+        >
+          <img
+            class="w-[20px] md:w-[41px]"
+            src="./assets/logos/modalexit.svg"
+            alt=""
+          />
+        </div>
+        <div class="p-3 md:p-14 flex flex-col items-center w-full">
+          <div
+            class="border rounded-full bg-[#272727] w-[50%] sm:w-auto pb-9 px-5 flex justify-center items-center -mt-24 md:-mt-40"
+          >
+            <img src="./assets/img/modallogo.png" alt="" />
+          </div>
+          <p class="text-[#F26B21] text-[20px] md:text-[36px] font-bold py-4">
+            عنوان القائمة
+          </p>
+          <div class="flex flex-col justify-end gap-4 py-5 w-full">
+            <input
+              dir="rtl"
+              class="bg-[#FFFFFF1A] placeholder:text-[24px] placeholder:font-light rounded-xl p-4 w-full"
+              placeholder="الاسم"
+              type="text"
+            />
+            <input
+              dir="rtl"
+              class="bg-[#FFFFFF1A] placeholder:text-[24px] placeholder:font-light rounded-xl p-4 w-full"
+              placeholder="الهاتف"
+              type="text"
+            />
+            <input
+              dir="rtl"
+              class="bg-[#FFFFFF1A] placeholder:text-[24px] placeholder:font-light rounded-xl p-4 w-full"
+              placeholder="البريد الإلكتروني"
+              type="email"
+            />
+            <textarea
+              dir="rtl"
+              rows="4"
+              class="bg-[#FFFFFF1A] placeholder:text-[24px] placeholder:font-light rounded-xl p-4 w-full resize-none"
+              placeholder="رسالتك"
+            ></textarea>
+          </div>
+          <div class="flex gap-3 md:gap-6 w-full">
+            <button
+              class="md:text-[24px] font-bold text-[18px] bg-[#F26B21] w-full rounded-lg p-2 md:p-4"
+            >
+              تطبيق
+            </button>
+            <button
+              class="md:text-[24px] font-bold text-[18px] bg-transparent w-full text-[#F26B21] border border-[#F26B21] rounded-lg p-2 md:p-4"
+            >
+              إلغاء
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    <script src="./script.js" defer></script>
+  </body>
+</html>
